@@ -8,7 +8,7 @@ An offline Android reference for vitamins, minerals, food composition and select
 
 ## Video presentation
 
-[![Watch the Vitamins & Minerals presentation](media/presentation/poster.png)](https://github.com/vaulthunt3r/Vitamins-Minerals/releases/download/v0.24.1/vitamins-minerals-0.24.1-presentation.mp4)
+https://github.com/user-attachments/assets/b38abee3-d12a-42fb-8691-567f7836ed3a
 
 **66 seconds · 1920 × 1080 · English text · Russian subtitles · No audio.**
 
