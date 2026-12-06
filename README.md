@@ -2,7 +2,7 @@
 
 An offline Android reference for vitamins, minerals, food composition and selected pharmacy products.
 
-**Version 0.24.1 · Android 8.0+ · One universal APK · English / Русский**
+**Version 0.24.1 · Android 8.0+ · One universal APK · English / Russian**
 
 [Download APK](https://github.com/vaulthunt3r/Vitamins-Minerals/releases/download/v0.24.1/vitamins-minerals-0.24.1.apk) · [Latest release](https://github.com/vaulthunt3r/Vitamins-Minerals/releases/latest)
 
@@ -35,7 +35,7 @@ This is an educational reference, not a diagnosis or an individual treatment pla
 1. Open this repository's **Releases** page and select **v0.24.1**.
 2. Download **`vitamins-minerals-0.24.1.apk`**. This is the only application APK; no processor, language or theme variant is needed.
 3. Open the file on an Android 8.0 / API 26 or newer device and, if prompted, allow installation from the app used to open it.
-4. Use the side menu → **Settings** to choose English / Русский and Light / Dark.
+4. Use the side menu → **Settings** to choose English / Russian and Light / Dark.
 
 The APK is 414,639 bytes. Its SHA-256 is:
 
