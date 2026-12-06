@@ -1,0 +1,17 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'ru.vitamins.guide'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'org.vitamins.guide'
+        minSdk 26
+        targetSdk 35
+        versionCode 28
+        versionName '0.24.1'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}

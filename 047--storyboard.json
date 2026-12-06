@@ -1,0 +1,65 @@
+{
+  "title": "Vitamins & Minerals 0.24.1",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "audio": false,
+  "screenLanguage": "en",
+  "subtitleLanguage": "ru",
+  "scenes": [
+    {
+      "id": "intro", "duration": 7,
+      "title": "Vitamins\n& Minerals",
+      "body": "An offline reference for Android",
+      "captions": ["Офлайн-справочник витаминов\nи минералов для Android.", "Знакомьтесь с публичной версией 0.24.1."]
+    },
+    {
+      "id": "nutrients", "duration": 9,
+      "title": "Explore each nutrient",
+      "body": "Daily intake references\nFood sources and interactions",
+      "captions": ["В справочнике 29 нутриентов.\nВыбирайте вещество и открывайте его карточку.", "Изучайте справочные нормы, пищевые источники\nи сведения о взаимодействиях."]
+    },
+    {
+      "id": "food", "duration": 10,
+      "title": "Calculate a portion",
+      "body": "Choose a food and enter its weight",
+      "captions": ["Выберите один из 131 продуктов питания\nи укажите вес съедобной части.", "50,5 г малины — около 13,231 мг витамина C.\nРасчёт по усреднённым данным USDA."]
+    },
+    {
+      "id": "symptoms", "duration": 8,
+      "title": "Explore symptom links",
+      "body": "59 reference entries\nContext and sources for further reading",
+      "captions": ["59 записей о симптомах со ссылками\nна справочные материалы.", "Симптомы не подтверждают дефицит.\nПриложение не ставит диагноз."]
+    },
+    {
+      "id": "products", "duration": 10,
+      "title": "Check the exact product",
+      "body": "Form, ingredients and source date",
+      "captions": ["В каталоге 45 аптечных примеров\nс фильтрами по пяти странам.", "Проверяйте форму, состав и источник.\nСодержание таблетки не является назначенной дозой."]
+    },
+    {
+      "id": "settings", "duration": 9,
+      "title": "Make it comfortable",
+      "body": "English and Russian\nLight and dark themes",
+      "captions": ["Выберите английский или русский язык\nв настройках приложения.", "Переключайтесь между светлой и тёмной темами.\nВыбранные настройки сохраняются."]
+    },
+    {
+      "id": "offline", "duration": 7,
+      "title": "Read without a connection",
+      "body": "All reference content is included\nExternal sources open in your browser",
+      "captions": ["Справочные данные входят в приложение\nи доступны без интернета.", "Источники открываются в браузере.\nДля них нужен интернет."]
+    },
+    {
+      "id": "close", "duration": 6,
+      "title": "Vitamins & Minerals",
+      "body": "One universal APK",
+      "captions": ["Vitamins & Minerals 0.24.1.\nОдин APK для Android 8.0+.", "Образовательный справочник.\nЛечение обсуждайте с врачом."]
+    }
+  ],
+  "evidence": {
+    "content": "Public 0.24.1 bundled nutrients.en.json, knowledge.en.json and foods.en.json",
+    "screenshots": "Public 0.24.1 offline Android emulator run public-92a4c98602eb",
+    "foodExample": "The public UI check selects raspberries, adult male profile, 50.5 g; the captured result is 13.231 mg vitamin C.",
+    "publicationStatus": "Prepared locally. No GitHub publication or download URL is claimed."
+  }
+}

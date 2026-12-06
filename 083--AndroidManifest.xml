@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.vitamins.guide.tests">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35" />
+    <application android:label="Guide checks" />
+    <instrumentation android:name="ru.vitamins.guide.GuideInstrumentation" android:targetPackage="org.vitamins.guide" android:functionalTest="true" />
+</manifest>

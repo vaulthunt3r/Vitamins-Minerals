@@ -1,0 +1,16 @@
+build/
+/artifacts/
+.gradle/
+local.properties
+/local-build.json
+*.jks
+*.keystore
+.idea/
+*.iml
+*.apk
+*.aab
+*.idsig
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

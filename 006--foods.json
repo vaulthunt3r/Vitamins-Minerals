@@ -1,0 +1,6121 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "title": "USDA FoodData Central · SR Legacy",
+    "release": "2018-04",
+    "checkedAt": "2026-11-23",
+    "url": "https://fdc.nal.usda.gov/download-datasets/",
+    "download": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_json_2018-04.zip",
+    "zipSha256": "0fe8ae486a2c8eb42cb96413f058deb51863a46c8fb8eeb4b1fb45006dd338ef",
+    "license": "Public domain / CC0"
+  },
+  "basisGrams": 100,
+  "nutrients": [
+    {
+      "id": "vitamin-a",
+      "number": "320",
+      "sourceUnit": "µg",
+      "unit": "мкг RAE",
+      "factor": 1,
+      "references": [
+        {
+          "type": "AI",
+          "male": 400,
+          "female": 400
+        },
+        {
+          "type": "AI",
+          "male": 500,
+          "female": 500
+        },
+        {
+          "type": "RDA",
+          "male": 300,
+          "female": 300
+        },
+        {
+          "type": "RDA",
+          "male": 400,
+          "female": 400
+        },
+        {
+          "type": "RDA",
+          "male": 600,
+          "female": 600
+        },
+        {
+          "type": "RDA",
+          "male": 900,
+          "female": 700,
+          "pregnancy": 750,
+          "lactation": 1200
+        },
+        {
+          "type": "RDA",
+          "male": 900,
+          "female": 700,
+          "pregnancy": 770,
+          "lactation": 1300
+        },
+        {
+          "type": "RDA",
+          "male": 900,
+          "female": 700,
+          "pregnancy": 770,
+          "lactation": 1300
+        },
+        {
+          "type": "RDA",
+          "male": 900,
+          "female": 700
+        },
+        {
+          "type": "RDA",
+          "male": 900,
+          "female": 700
+        }
+      ],
+      "sources": [
+        "norms-vitamin-a"
+      ]
+    },
+    {
+      "id": "vitamin-b1",
+      "number": "404",
+      "sourceUnit": "mg",
+      "unit": "мг",
+      "factor": 1,
+      "references": [
+        {
+          "type": "AI",
+          "male": 0.2,
+          "female": 0.2
+        },
+        {
+          "type": "AI",
+          "male": 0.3,
+          "female": 0.3
+        },
+        {
+          "type": "RDA",
+          "male": 0.5,
+          "female": 0.5
+        },
+        {
+          "type": "RDA",
+          "male": 0.6,
+          "female": 0.6
+        },
+        {
+          "type": "RDA",
+          "male": 0.9,
+          "female": 0.9
+        },
+        {
+          "type": "RDA",
+          "male": 1.2,
+          "female": 1,
+          "pregnancy": 1.4,
+          "lactation": 1.4
+        },
+        {
+          "type": "RDA",
+          "male": 1.2,
+          "female": 1.1,
+          "pregnancy": 1.4,
+          "lactation": 1.4
+        },
+        {
+          "type": "RDA",
+          "male": 1.2,
+          "female": 1.1,
+          "pregnancy": 1.4,
+          "lactation": 1.4
+        },
+        {
+          "type": "RDA",
+          "male": 1.2,
+          "female": 1.1
+        },
+        {
+          "type": "RDA",
+          "male": 1.2,
+          "female": 1.1
+        }
+      ],
+      "sources": [
+        "norms-vitamin-b1"
+      ]
+    },
+    {
+      "id": "vitamin-b2",
+      "number": "405",
+      "sourceUnit": "mg",
+      "unit": "мг",
+      "factor": 1,
+      "references": [
+        {
+          "type": "AI",
+          "male": 0.3,
+          "female": 0.3
+        },
+        {
+          "type": "AI",
+          "male": 0.4,
+          "female": 0.4
+        },
+        {
+          "type": "RDA",
+          "male": 0.5,
+          "female": 0.5
+        },
+        {
+          "type": "RDA",
+          "male": 0.6,
+          "female": 0.6
+        },
+        {
+          "type": "RDA",
+          "male": 0.9,
+          "female": 0.9
+        },
+        {
+          "type": "RDA",
+          "male": 1.3,
+          "female": 1,
+          "pregnancy": 1.4,
+          "lactation": 1.6
+        },
+        {
+          "type": "RDA",
+          "male": 1.3,
+          "female": 1.1,
+          "pregnancy": 1.4,
+          "lactation": 1.6
+        },
+        {
+          "type": "RDA",
+          "male": 1.3,
+          "female": 1.1,
+          "pregnancy": 1.4,
+          "lactation": 1.6
+        },
+        {
+          "type": "RDA",
+          "male": 1.3,
+          "female": 1.1
+        },
+        {
+          "type": "RDA",
+          "male": 1.3,
+          "female": 1.1
+        }
+      ],
+      "sources": [
+        "norms-vitamin-b2"
+      ]
+    },
+    {
+      "id": "vitamin-b3",
+      "number": "406",
+      "sourceUnit": "mg",
+      "unit": "мг",
+      "factor": 1,
+      "references": [
+        {
+          "type": "AI",
+          "male": 2,
+          "female": 2
+        },
+        {
+          "type": "AI"
+        },
+        {
+          "type": "RDA"
+        },
+        {
+          "type": "RDA"
+        },
+        {
+          "type": "RDA"
+        },
+        {
+          "type": "RDA"
+        },
+        {
+          "type": "RDA"
+        },
+        {
+          "type": "RDA"
+        },
+        {
+          "type": "RDA"
+        },
+        {
+          "type": "RDA"
+        }
+      ],
+      "sources": [
+        "norms-vitamin-b3"
+      ]
+    },
+    {
+      "id": "vitamin-b5",
+      "number": "410",
+      "sourceUnit": "mg",
+      "unit": "мг",
+      "factor": 1,
+      "references": [
+        {
+          "type": "AI",
+          "male": 1.7,
+          "female": 1.7
+        },
+        {
+          "type": "AI",
+          "male": 1.8,
+          "female": 1.8
+        },
+        {
+          "type": "AI",
+          "male": 2,
+          "female": 2
+        },
+        {
+          "type": "AI",
+          "male": 3,
+          "female": 3
+        },
+        {
+          "type": "AI",
+          "male": 4,
+          "female": 4
+        },
+        {
+          "type": "AI",
+          "male": 5,
+          "female": 5,
+          "pregnancy": 6,
+          "lactation": 7
+        },
+        {
+          "type": "AI",
+          "male": 5,
+          "female": 5,
+          "pregnancy": 6,
+          "lactation": 7
+        },
+        {
+          "type": "AI",
+          "male": 5,
+          "female": 5,
+          "pregnancy": 6,
+          "lactation": 7
+        },
+        {
+          "type": "AI",
+          "male": 5,
+          "female": 5
+        },
+        {
+          "type": "AI",
+          "male": 5,
+          "female": 5
+        }
+      ],
+      "sources": [
+        "norms-vitamin-b5"
+      ]
+    },
+    {
+      "id": "vitamin-b6",
+      "number": "415",
+      "sourceUnit": "mg",
+      "unit": "мг",
+      "factor": 1,
+      "references": [
+        {
+          "type": "AI",
+          "male": 0.1,
+          "female": 0.1
+        },
+        {
+          "type": "AI",
+          "male": 0.3,
+          "female": 0.3
+        },
+        {
+          "type": "RDA",
+          "male": 0.5,
+          "female": 0.5
+        },
+        {
+          "type": "RDA",
+          "male": 0.6,
+          "female": 0.6
+        },
+        {
+          "type": "RDA",
+          "male": 1,
+          "female": 1
+        },
+        {
+          "type": "RDA",
+          "male": 1.3,
+          "female": 1.2,
+          "pregnancy": 1.9,
+          "lactation": 2
+        },
+        {
+          "type": "RDA",
+          "male": 1.3,
+          "female": 1.3,
+          "pregnancy": 1.9,
+          "lactation": 2
+        },
+        {
+          "type": "RDA",
+          "male": 1.3,
+          "female": 1.3,
+          "pregnancy": 1.9,
+          "lactation": 2
+        },
+        {
+          "type": "RDA",
+          "male": 1.7,
+          "female": 1.5
+        },
+        {
+          "type": "RDA",
+          "male": 1.7,
+          "female": 1.5
+        }
+      ],
+      "sources": [
+        "norms-vitamin-b6"
+      ]
+    },
+    {
+      "id": "vitamin-b7",
+      "number": null,
+      "sourceUnit": null,
+      "unit": "мкг",
+      "factor": 1,
+      "references": [
+        {
+          "type": "AI",
+          "male": 5,
+          "female": 5
+        },
+        {
+          "type": "AI",
+          "male": 6,
+          "female": 6
+        },
+        {
+          "type": "AI",
+          "male": 8,
+          "female": 8
+        },
+        {
+          "type": "AI",
+          "male": 12,
+          "female": 12
+        },
+        {
+          "type": "AI",
+          "male": 20,
+          "female": 20
+        },
+        {
+          "type": "AI",
+          "male": 25,
+          "female": 25,
+          "pregnancy": 30,
+          "lactation": 35
+        },
+        {
+          "type": "AI",
+          "male": 30,
+          "female": 30,
+          "pregnancy": 30,
+          "lactation": 35
+        },
+        {
+          "type": "AI",
+          "male": 30,
+          "female": 30,
+          "pregnancy": 30,
+          "lactation": 35
+        },
+        {
+          "type": "AI",
+          "male": 30,
+          "female": 30
+        },
+        {
+          "type": "AI",
+          "male": 30,
+          "female": 30
+        }
+      ],
+      "sources": [
+        "norms-vitamin-b7"
+      ]
+    },
+    {
+      "id": "vitamin-b9",
+      "number": "435",
+      "sourceUnit": "µg",
+      "unit": "мкг DFE",
+      "factor": 1,
+      "references": [
+        {
+          "type": "AI",
+          "male": 65,
+          "female": 65
+        },
+        {
+          "type": "AI",
+          "male": 80,
+          "female": 80
+        },
+        {
+          "type": "RDA",
+          "male": 150,
+          "female": 150
+        },
+        {
+          "type": "RDA",
+          "male": 200,
+          "female": 200
+        },
+        {
+          "type": "RDA",
+          "male": 300,
+          "female": 300
+        },
+        {
+          "type": "RDA",
+          "male": 400,
+          "female": 400,
+          "pregnancy": 600,
+          "lactation": 500
+        },
+        {
+          "type": "RDA",
+          "male": 400,
+          "female": 400,
+          "pregnancy": 600,
+          "lactation": 500
+        },
+        {
+          "type": "RDA",
+          "male": 400,
+          "female": 400,
+          "pregnancy": 600,
+          "lactation": 500
+        },
+        {
+          "type": "RDA",
+          "male": 400,
+          "female": 400
+        },
+        {
+          "type": "RDA",
+          "male": 400,
+          "female": 400
+        }
+      ],
+      "sources": [
+        "norms-vitamin-b9"
+      ]
+    },
+    {
+      "id": "vitamin-b12",
+      "number": "418",
+      "sourceUnit": "µg",
+      "unit": "мкг",
+      "factor": 1,
+      "references": [
+        {
+          "type": "AI",
+          "male": 0.4,
+          "female": 0.4
+        },
+        {
+          "type": "AI",
+          "male": 0.5,
+          "female": 0.5
+        },
+        {
+          "type": "RDA",
+          "male": 0.9,
+          "female": 0.9
+        },
+        {
+          "type": "RDA",
+          "male": 1.2,
+          "female": 1.2
+        },
+        {
+          "type": "RDA",
+          "male": 1.8,
+          "female": 1.8
+        },
+        {
+          "type": "RDA",
+          "male": 2.4,
+          "female": 2.4,
+          "pregnancy": 2.6,
+          "lactation": 2.8
+        },
+        {
+          "type": "RDA",
+          "male": 2.4,
+          "female": 2.4,
+          "pregnancy": 2.6,
+          "lactation": 2.8
+        },
+        {
+          "type": "RDA",
+          "male": 2.4,
+          "female": 2.4,
+          "pregnancy": 2.6,
+          "lactation": 2.8
+        },
+        {
+          "type": "RDA",
+          "male": 2.4,
+          "female": 2.4
+        },
+        {
+          "type": "RDA",
+          "male": 2.4,
+          "female": 2.4
+        }
+      ],
+      "sources": [
+        "norms-vitamin-b12"
+      ]
+    },
+    {
+      "id": "vitamin-c",
+      "number": "401",
+      "sourceUnit": "mg",
+      "unit": "мг",
+      "factor": 1,
+      "references": [
+        {
+          "type": "AI",
+          "male": 40,
+          "female": 40
+        },
+        {
+          "type": "AI",
+          "male": 50,
+          "female": 50
+        },
+        {
+          "type": "RDA",
+          "male": 15,
+          "female": 15
+        },
+        {
+          "type": "RDA",
+          "male": 25,
+          "female": 25
+        },
+        {
+          "type": "RDA",
+          "male": 45,
+          "female": 45
+        },
+        {
+          "type": "RDA",
+          "male": 75,
+          "female": 65,
+          "pregnancy": 80,
+          "lactation": 115
+        },
+        {
+          "type": "RDA",
+          "male": 90,
+          "female": 75,
+          "pregnancy": 85,
+          "lactation": 120
+        },
+        {
+          "type": "RDA",
+          "male": 90,
+          "female": 75,
+          "pregnancy": 85,
+          "lactation": 120
+        },
+        {
+          "type": "RDA",
+          "male": 90,
+          "female": 75
+        },
+        {
+          "type": "RDA",
+          "male": 90,
+          "female": 75
+        }
+      ],
+      "sources": [
+        "norms-vitamin-c"
+      ]
+    },
+    {
+      "id": "vitamin-d",
+      "number": "328",
+      "sourceUnit": "µg",
+      "unit": "мкг",
+      "factor": 1,
+      "references": [
+        {
+          "type": "AI",
+          "male": 10,
+          "female": 10
+        },
+        {
+          "type": "AI",
+          "male": 10,
+          "female": 10
+        },
+        {
+          "type": "RDA",
+          "male": 15,
+          "female": 15
+        },
+        {
+          "type": "RDA",
+          "male": 15,
+          "female": 15
+        },
+        {
+          "type": "RDA",
+          "male": 15,
+          "female": 15
+        },
+        {
+          "type": "RDA",
+          "male": 15,
+          "female": 15,
+          "pregnancy": 15,
+          "lactation": 15
+        },
+        {
+          "type": "RDA",
+          "male": 15,
+          "female": 15,
+          "pregnancy": 15,
+          "lactation": 15
+        },
+        {
+          "type": "RDA",
+          "male": 15,
+          "female": 15,
+          "pregnancy": 15,
+          "lactation": 15
+        },
+        {
+          "type": "RDA",
+          "male": 15,
+          "female": 15
+        },
+        {
+          "type": "RDA",
+          "male": 20,
+          "female": 20
+        }
+      ],
+      "sources": [
+        "norms-vitamin-d"
+      ]
+    },
+    {
+      "id": "vitamin-e",
+      "number": "323",
+      "sourceUnit": "mg",
+      "unit": "мг α-токоферола",
+      "factor": 1,
+      "references": [
+        {
+          "type": "AI",
+          "male": 4,
+          "female": 4
+        },
+        {
+          "type": "AI",
+          "male": 5,
+          "female": 5
+        },
+        {
+          "type": "RDA",
+          "male": 6,
+          "female": 6
+        },
+        {
+          "type": "RDA",
+          "male": 7,
+          "female": 7
+        },
+        {
+          "type": "RDA",
+          "male": 11,
+          "female": 11
+        },
+        {
+          "type": "RDA",
+          "male": 15,
+          "female": 15,
+          "pregnancy": 15,
+          "lactation": 19
+        },
+        {
+          "type": "RDA",
+          "male": 15,
+          "female": 15,
+          "pregnancy": 15,
+          "lactation": 19
+        },
+        {
+          "type": "RDA",
+          "male": 15,
+          "female": 15,
+          "pregnancy": 15,
+          "lactation": 19
+        },
+        {
+          "type": "RDA",
+          "male": 15,
+          "female": 15
+        },
+        {
+          "type": "RDA",
+          "male": 15,
+          "female": 15
+        }
+      ],
+      "sources": [
+        "vitamin-e"
+      ]
+    },
+    {
+      "id": "vitamin-k",
+      "number": "430",
+      "sourceUnit": "µg",
+      "unit": "мкг",
+      "factor": 1,
+      "references": [
+        {
+          "type": "AI",
+          "male": 2,
+          "female": 2
+        },
+        {
+          "type": "AI",
+          "male": 2.5,
+          "female": 2.5
+        },
+        {
+          "type": "AI",
+          "male": 30,
+          "female": 30
+        },
+        {
+          "type": "AI",
+          "male": 55,
+          "female": 55
+        },
+        {
+          "type": "AI",
+          "male": 60,
+          "female": 60
+        },
+        {
+          "type": "AI",
+          "male": 75,
+          "female": 75,
+          "pregnancy": 75,
+          "lactation": 75
+        },
+        {
+          "type": "AI",
+          "male": 120,
+          "female": 90,
+          "pregnancy": 90,
+          "lactation": 90
+        },
+        {
+          "type": "AI",
+          "male": 120,
+          "female": 90,
+          "pregnancy": 90,
+          "lactation": 90
+        },
+        {
+          "type": "AI",
+          "male": 120,
+          "female": 90
+        },
+        {
+          "type": "AI",
+          "male": 120,
+          "female": 90
+        }
+      ],
+      "sources": [
+        "norms-vitamin-k"
+      ]
+    },
+    {
+      "id": "calcium",
+      "number": "301",
+      "sourceUnit": "mg",
+      "unit": "мг",
+      "factor": 1,
+      "references": [
+        {
+          "type": "AI",
+          "male": 200,
+          "female": 200
+        },
+        {
+          "type": "AI",
+          "male": 260,
+          "female": 260
+        },
+        {
+          "type": "RDA",
+          "male": 700,
+          "female": 700
+        },
+        {
+          "type": "RDA",
+          "male": 1000,
+          "female": 1000
+        },
+        {
+          "type": "RDA",
+          "male": 1300,
+          "female": 1300
+        },
+        {
+          "type": "RDA",
+          "male": 1300,
+          "female": 1300,
+          "pregnancy": 1300,
+          "lactation": 1300
+        },
+        {
+          "type": "RDA",
+          "male": 1000,
+          "female": 1000,
+          "pregnancy": 1000,
+          "lactation": 1000
+        },
+        {
+          "type": "RDA",
+          "male": 1000,
+          "female": 1000,
+          "pregnancy": 1000,
+          "lactation": 1000
+        },
+        {
+          "type": "RDA",
+          "male": 1000,
+          "female": 1200
+        },
+        {
+          "type": "RDA",
+          "male": 1200,
+          "female": 1200
+        }
+      ],
+      "sources": [
+        "calcium"
+      ]
+    },
+    {
+      "id": "magnesium",
+      "number": "304",
+      "sourceUnit": "mg",
+      "unit": "мг",
+      "factor": 1,
+      "references": [
+        {
+          "type": "AI",
+          "male": 30,
+          "female": 30
+        },
+        {
+          "type": "AI",
+          "male": 75,
+          "female": 75
+        },
+        {
+          "type": "RDA",
+          "male": 80,
+          "female": 80
+        },
+        {
+          "type": "RDA",
+          "male": 130,
+          "female": 130
+        },
+        {
+          "type": "RDA",
+          "male": 240,
+          "female": 240
+        },
+        {
+          "type": "RDA",
+          "male": 410,
+          "female": 360,
+          "pregnancy": 400,
+          "lactation": 360
+        },
+        {
+          "type": "RDA",
+          "male": 400,
+          "female": 310,
+          "pregnancy": 350,
+          "lactation": 310
+        },
+        {
+          "type": "RDA",
+          "male": 420,
+          "female": 320,
+          "pregnancy": 360,
+          "lactation": 320
+        },
+        {
+          "type": "RDA",
+          "male": 420,
+          "female": 320
+        },
+        {
+          "type": "RDA",
+          "male": 420,
+          "female": 320
+        }
+      ],
+      "sources": [
+        "magnesium"
+      ]
+    },
+    {
+      "id": "potassium",
+      "number": "306",
+      "sourceUnit": "mg",
+      "unit": "мг",
+      "factor": 1,
+      "references": [
+        {
+          "type": "AI",
+          "male": 400,
+          "female": 400
+        },
+        {
+          "type": "AI",
+          "male": 860,
+          "female": 860
+        },
+        {
+          "type": "AI",
+          "male": 2000,
+          "female": 2000
+        },
+        {
+          "type": "AI",
+          "male": 2300,
+          "female": 2300
+        },
+        {
+          "type": "AI",
+          "male": 2500,
+          "female": 2300
+        },
+        {
+          "type": "AI",
+          "male": 3000,
+          "female": 2300,
+          "pregnancy": 2600,
+          "lactation": 2500
+        },
+        {
+          "type": "AI",
+          "male": 3400,
+          "female": 2600,
+          "pregnancy": 2900,
+          "lactation": 2800
+        },
+        {
+          "type": "AI",
+          "male": 3400,
+          "female": 2600,
+          "pregnancy": 2900,
+          "lactation": 2800
+        },
+        {
+          "type": "AI",
+          "male": 3400,
+          "female": 2600
+        },
+        {
+          "type": "AI",
+          "male": 3400,
+          "female": 2600
+        }
+      ],
+      "sources": [
+        "norms-potassium"
+      ]
+    },
+    {
+      "id": "sodium",
+      "number": "307",
+      "sourceUnit": "mg",
+      "unit": "мг",
+      "factor": 1,
+      "references": [
+        {
+          "type": "AI",
+          "male": 110,
+          "female": 110
+        },
+        {
+          "type": "AI",
+          "male": 370,
+          "female": 370
+        },
+        {
+          "type": "AI",
+          "male": 800,
+          "female": 800
+        },
+        {
+          "type": "AI",
+          "male": 1000,
+          "female": 1000
+        },
+        {
+          "type": "AI",
+          "male": 1200,
+          "female": 1200
+        },
+        {
+          "type": "AI",
+          "male": 1500,
+          "female": 1500,
+          "pregnancy": 1500,
+          "lactation": 1500
+        },
+        {
+          "type": "AI",
+          "male": 1500,
+          "female": 1500,
+          "pregnancy": 1500,
+          "lactation": 1500
+        },
+        {
+          "type": "AI",
+          "male": 1500,
+          "female": 1500,
+          "pregnancy": 1500,
+          "lactation": 1500
+        },
+        {
+          "type": "AI",
+          "male": 1500,
+          "female": 1500
+        },
+        {
+          "type": "AI",
+          "male": 1500,
+          "female": 1500
+        }
+      ],
+      "sources": [
+        "sodium-nasem"
+      ]
+    },
+    {
+      "id": "chloride",
+      "number": null,
+      "sourceUnit": null,
+      "unit": "мг",
+      "factor": 1,
+      "references": [
+        {
+          "type": "AI",
+          "male": 180,
+          "female": 180
+        },
+        {
+          "type": "AI",
+          "male": 570,
+          "female": 570
+        },
+        {
+          "type": "AI",
+          "male": 1500,
+          "female": 1500
+        },
+        {
+          "type": "AI",
+          "male": 1900,
+          "female": 1900
+        },
+        {
+          "type": "AI",
+          "male": 2300,
+          "female": 2300
+        },
+        {
+          "type": "AI",
+          "male": 2300,
+          "female": 2300,
+          "pregnancy": 2300,
+          "lactation": 2300
+        },
+        {
+          "type": "AI",
+          "male": 2300,
+          "female": 2300,
+          "pregnancy": 2300,
+          "lactation": 2300
+        },
+        {
+          "type": "AI",
+          "male": 2300,
+          "female": 2300,
+          "pregnancy": 2300,
+          "lactation": 2300
+        },
+        {
+          "type": "AI",
+          "male": 2000,
+          "female": 2000
+        },
+        {
+          "type": "AI",
+          "male": 1800,
+          "female": 1800
+        }
+      ],
+      "sources": [
+        "chloride"
+      ]
+    },
+    {
+      "id": "sulfur",
+      "number": null,
+      "sourceUnit": null,
+      "unit": "мг",
+      "factor": 1,
+      "references": [
+        {
+          "type": "Не установлена"
+        },
+        {
+          "type": "Не установлена"
+        },
+        {
+          "type": "Не установлена"
+        },
+        {
+          "type": "Не установлена"
+        },
+        {
+          "type": "Не установлена"
+        },
+        {
+          "type": "Не установлена"
+        },
+        {
+          "type": "Не установлена"
+        },
+        {
+          "type": "Не установлена"
+        },
+        {
+          "type": "Не установлена"
+        },
+        {
+          "type": "Не установлена"
+        }
+      ],
+      "sources": [
+        "sulfate-nasem"
+      ]
+    },
+    {
+      "id": "phosphorus",
+      "number": "305",
+      "sourceUnit": "mg",
+      "unit": "мг",
+      "factor": 1,
+      "references": [
+        {
+          "type": "AI",
+          "male": 100,
+          "female": 100
+        },
+        {
+          "type": "AI",
+          "male": 275,
+          "female": 275
+        },
+        {
+          "type": "RDA",
+          "male": 460,
+          "female": 460
+        },
+        {
+          "type": "RDA",
+          "male": 500,
+          "female": 500
+        },
+        {
+          "type": "RDA",
+          "male": 1250,
+          "female": 1250
+        },
+        {
+          "type": "RDA",
+          "male": 1250,
+          "female": 1250,
+          "pregnancy": 1250,
+          "lactation": 1250
+        },
+        {
+          "type": "RDA",
+          "male": 700,
+          "female": 700,
+          "pregnancy": 700,
+          "lactation": 700
+        },
+        {
+          "type": "RDA",
+          "male": 700,
+          "female": 700,
+          "pregnancy": 700,
+          "lactation": 700
+        },
+        {
+          "type": "RDA",
+          "male": 700,
+          "female": 700
+        },
+        {
+          "type": "RDA",
+          "male": 700,
+          "female": 700
+        }
+      ],
+      "sources": [
+        "phosphorus"
+      ]
+    },
+    {
+      "id": "iron",
+      "number": "303",
+      "sourceUnit": "mg",
+      "unit": "мг",
+      "factor": 1,
+      "references": [
+        {
+          "type": "AI",
+          "male": 0.27,
+          "female": 0.27
+        },
+        {
+          "type": "RDA",
+          "male": 11,
+          "female": 11
+        },
+        {
+          "type": "RDA",
+          "male": 7,
+          "female": 7
+        },
+        {
+          "type": "RDA",
+          "male": 10,
+          "female": 10
+        },
+        {
+          "type": "RDA",
+          "male": 8,
+          "female": 8
+        },
+        {
+          "type": "RDA",
+          "male": 11,
+          "female": 15,
+          "pregnancy": 27,
+          "lactation": 10
+        },
+        {
+          "type": "RDA",
+          "male": 8,
+          "female": 18,
+          "pregnancy": 27,
+          "lactation": 9
+        },
+        {
+          "type": "RDA",
+          "male": 8,
+          "female": 18,
+          "pregnancy": 27,
+          "lactation": 9
+        },
+        {
+          "type": "RDA",
+          "male": 8,
+          "female": 8
+        },
+        {
+          "type": "RDA",
+          "male": 8,
+          "female": 8
+        }
+      ],
+      "sources": [
+        "norms-iron"
+      ]
+    },
+    {
+      "id": "iodine",
+      "number": null,
+      "sourceUnit": null,
+      "unit": "мкг",
+      "factor": 1,
+      "references": [
+        {
+          "type": "AI",
+          "male": 110,
+          "female": 110
+        },
+        {
+          "type": "AI",
+          "male": 130,
+          "female": 130
+        },
+        {
+          "type": "RDA",
+          "male": 90,
+          "female": 90
+        },
+        {
+          "type": "RDA",
+          "male": 90,
+          "female": 90
+        },
+        {
+          "type": "RDA",
+          "male": 120,
+          "female": 120
+        },
+        {
+          "type": "RDA",
+          "male": 150,
+          "female": 150,
+          "pregnancy": 220,
+          "lactation": 290
+        },
+        {
+          "type": "RDA",
+          "male": 150,
+          "female": 150,
+          "pregnancy": 220,
+          "lactation": 290
+        },
+        {
+          "type": "RDA",
+          "male": 150,
+          "female": 150,
+          "pregnancy": 220,
+          "lactation": 290
+        },
+        {
+          "type": "RDA",
+          "male": 150,
+          "female": 150
+        },
+        {
+          "type": "RDA",
+          "male": 150,
+          "female": 150
+        }
+      ],
+      "sources": [
+        "iodine"
+      ]
+    },
+    {
+      "id": "zinc",
+      "number": "309",
+      "sourceUnit": "mg",
+      "unit": "мг",
+      "factor": 1,
+      "references": [
+        {
+          "type": "AI",
+          "male": 2,
+          "female": 2
+        },
+        {
+          "type": "RDA",
+          "male": 3,
+          "female": 3
+        },
+        {
+          "type": "RDA",
+          "male": 3,
+          "female": 3
+        },
+        {
+          "type": "RDA",
+          "male": 5,
+          "female": 5
+        },
+        {
+          "type": "RDA",
+          "male": 8,
+          "female": 8
+        },
+        {
+          "type": "RDA",
+          "male": 11,
+          "female": 9,
+          "pregnancy": 12,
+          "lactation": 13
+        },
+        {
+          "type": "RDA",
+          "male": 11,
+          "female": 8,
+          "pregnancy": 11,
+          "lactation": 12
+        },
+        {
+          "type": "RDA",
+          "male": 11,
+          "female": 8,
+          "pregnancy": 11,
+          "lactation": 12
+        },
+        {
+          "type": "RDA",
+          "male": 11,
+          "female": 8
+        },
+        {
+          "type": "RDA",
+          "male": 11,
+          "female": 8
+        }
+      ],
+      "sources": [
+        "norms-zinc"
+      ]
+    },
+    {
+      "id": "copper",
+      "number": "312",
+      "sourceUnit": "mg",
+      "unit": "мкг",
+      "factor": 1000,
+      "references": [
+        {
+          "type": "AI",
+          "male": 200,
+          "female": 200
+        },
+        {
+          "type": "AI",
+          "male": 220,
+          "female": 220
+        },
+        {
+          "type": "RDA",
+          "male": 340,
+          "female": 340
+        },
+        {
+          "type": "RDA",
+          "male": 440,
+          "female": 440
+        },
+        {
+          "type": "RDA",
+          "male": 700,
+          "female": 700
+        },
+        {
+          "type": "RDA",
+          "male": 890,
+          "female": 890,
+          "pregnancy": 1000,
+          "lactation": 1300
+        },
+        {
+          "type": "RDA",
+          "male": 900,
+          "female": 900,
+          "pregnancy": 1000,
+          "lactation": 1300
+        },
+        {
+          "type": "RDA",
+          "male": 900,
+          "female": 900,
+          "pregnancy": 1000,
+          "lactation": 1300
+        },
+        {
+          "type": "RDA",
+          "male": 900,
+          "female": 900
+        },
+        {
+          "type": "RDA",
+          "male": 900,
+          "female": 900
+        }
+      ],
+      "sources": [
+        "norms-copper"
+      ]
+    },
+    {
+      "id": "manganese",
+      "number": "315",
+      "sourceUnit": "mg",
+      "unit": "мг",
+      "factor": 1,
+      "references": [
+        {
+          "type": "AI",
+          "male": 0.003,
+          "female": 0.003
+        },
+        {
+          "type": "AI",
+          "male": 0.6,
+          "female": 0.6
+        },
+        {
+          "type": "AI",
+          "male": 1.2,
+          "female": 1.2
+        },
+        {
+          "type": "AI",
+          "male": 1.5,
+          "female": 1.5
+        },
+        {
+          "type": "AI",
+          "male": 1.9,
+          "female": 1.6
+        },
+        {
+          "type": "AI",
+          "male": 2.2,
+          "female": 1.6,
+          "pregnancy": 2,
+          "lactation": 2.6
+        },
+        {
+          "type": "AI",
+          "male": 2.3,
+          "female": 1.8,
+          "pregnancy": 2,
+          "lactation": 2.6
+        },
+        {
+          "type": "AI",
+          "male": 2.3,
+          "female": 1.8,
+          "pregnancy": 2,
+          "lactation": 2.6
+        },
+        {
+          "type": "AI",
+          "male": 2.3,
+          "female": 1.8
+        },
+        {
+          "type": "AI",
+          "male": 2.3,
+          "female": 1.8
+        }
+      ],
+      "sources": [
+        "norms-manganese"
+      ]
+    },
+    {
+      "id": "selenium",
+      "number": "317",
+      "sourceUnit": "µg",
+      "unit": "мкг",
+      "factor": 1,
+      "references": [
+        {
+          "type": "AI",
+          "male": 15,
+          "female": 15
+        },
+        {
+          "type": "AI",
+          "male": 20,
+          "female": 20
+        },
+        {
+          "type": "RDA",
+          "male": 20,
+          "female": 20
+        },
+        {
+          "type": "RDA",
+          "male": 30,
+          "female": 30
+        },
+        {
+          "type": "RDA",
+          "male": 40,
+          "female": 40
+        },
+        {
+          "type": "RDA",
+          "male": 55,
+          "female": 55,
+          "pregnancy": 60,
+          "lactation": 70
+        },
+        {
+          "type": "RDA",
+          "male": 55,
+          "female": 55,
+          "pregnancy": 60,
+          "lactation": 70
+        },
+        {
+          "type": "RDA",
+          "male": 55,
+          "female": 55,
+          "pregnancy": 60,
+          "lactation": 70
+        },
+        {
+          "type": "RDA",
+          "male": 55,
+          "female": 55
+        },
+        {
+          "type": "RDA",
+          "male": 55,
+          "female": 55
+        }
+      ],
+      "sources": [
+        "norms-selenium"
+      ]
+    },
+    {
+      "id": "molybdenum",
+      "number": null,
+      "sourceUnit": null,
+      "unit": "мкг",
+      "factor": 1,
+      "references": [
+        {
+          "type": "AI",
+          "male": 2,
+          "female": 2
+        },
+        {
+          "type": "AI",
+          "male": 3,
+          "female": 3
+        },
+        {
+          "type": "RDA",
+          "male": 17,
+          "female": 17
+        },
+        {
+          "type": "RDA",
+          "male": 22,
+          "female": 22
+        },
+        {
+          "type": "RDA",
+          "male": 34,
+          "female": 34
+        },
+        {
+          "type": "RDA",
+          "male": 43,
+          "female": 43,
+          "pregnancy": 50,
+          "lactation": 50
+        },
+        {
+          "type": "RDA",
+          "male": 45,
+          "female": 45,
+          "pregnancy": 50,
+          "lactation": 50
+        },
+        {
+          "type": "RDA",
+          "male": 45,
+          "female": 45,
+          "pregnancy": 50,
+          "lactation": 50
+        },
+        {
+          "type": "RDA",
+          "male": 45,
+          "female": 45
+        },
+        {
+          "type": "RDA",
+          "male": 45,
+          "female": 45
+        }
+      ],
+      "sources": [
+        "norms-molybdenum"
+      ]
+    },
+    {
+      "id": "fluoride",
+      "number": "313",
+      "sourceUnit": "µg",
+      "unit": "мг",
+      "factor": 0.001,
+      "references": [
+        {
+          "type": "AI",
+          "male": 0.01,
+          "female": 0.01
+        },
+        {
+          "type": "AI",
+          "male": 0.5,
+          "female": 0.5
+        },
+        {
+          "type": "AI",
+          "male": 0.7,
+          "female": 0.7
+        },
+        {
+          "type": "AI",
+          "male": 1,
+          "female": 1
+        },
+        {
+          "type": "AI",
+          "male": 2,
+          "female": 2
+        },
+        {
+          "type": "AI",
+          "male": 3,
+          "female": 3,
+          "pregnancy": 3,
+          "lactation": 3
+        },
+        {
+          "type": "AI",
+          "male": 4,
+          "female": 3,
+          "pregnancy": 3,
+          "lactation": 3
+        },
+        {
+          "type": "AI",
+          "male": 4,
+          "female": 3,
+          "pregnancy": 3,
+          "lactation": 3
+        },
+        {
+          "type": "AI",
+          "male": 4,
+          "female": 3
+        },
+        {
+          "type": "AI",
+          "male": 4,
+          "female": 3
+        }
+      ],
+      "sources": [
+        "norms-fluoride"
+      ]
+    },
+    {
+      "id": "chromium",
+      "number": null,
+      "sourceUnit": null,
+      "unit": "мкг",
+      "factor": 1,
+      "references": [
+        {
+          "type": "Исторический AI",
+          "male": 0.2,
+          "female": 0.2
+        },
+        {
+          "type": "Исторический AI",
+          "male": 5.5,
+          "female": 5.5
+        },
+        {
+          "type": "Исторический AI",
+          "male": 11,
+          "female": 11
+        },
+        {
+          "type": "Исторический AI",
+          "male": 15,
+          "female": 15
+        },
+        {
+          "type": "Исторический AI",
+          "male": 25,
+          "female": 21
+        },
+        {
+          "type": "Исторический AI",
+          "male": 35,
+          "female": 24,
+          "pregnancy": 29,
+          "lactation": 44
+        },
+        {
+          "type": "Исторический AI",
+          "male": 35,
+          "female": 25,
+          "pregnancy": 30,
+          "lactation": 45
+        },
+        {
+          "type": "Исторический AI",
+          "male": 35,
+          "female": 25,
+          "pregnancy": 30,
+          "lactation": 45
+        },
+        {
+          "type": "Исторический AI",
+          "male": 30,
+          "female": 20
+        },
+        {
+          "type": "Исторический AI",
+          "male": 30,
+          "female": 20
+        }
+      ],
+      "sources": [
+        "norms-chromium"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "id": "usda-9003",
+      "ndb": "9003",
+      "fdcId": 171688,
+      "name": "Яблоко с кожурой, сырое",
+      "aliases": "яблоки яблока яблок",
+      "description": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+      "amounts": {
+        "vitamin-a": 3,
+        "vitamin-b1": 0.017,
+        "vitamin-b2": 0.026,
+        "vitamin-b3": 0.091,
+        "vitamin-b5": 0.061,
+        "vitamin-b6": 0.041,
+        "vitamin-b9": 3,
+        "vitamin-b12": 0,
+        "vitamin-c": 4.6,
+        "vitamin-d": 0,
+        "vitamin-e": 0.18,
+        "vitamin-k": 2.2,
+        "calcium": 6,
+        "magnesium": 5,
+        "potassium": 107,
+        "sodium": 1,
+        "phosphorus": 11,
+        "iron": 0.12,
+        "zinc": 0.04,
+        "copper": 27,
+        "manganese": 0.035,
+        "selenium": 0,
+        "fluoride": 0.0033
+      }
+    },
+    {
+      "id": "usda-9004",
+      "ndb": "9004",
+      "fdcId": 171689,
+      "name": "Яблоко без кожуры, сырое",
+      "aliases": "яблоки очищенное",
+      "description": "Apples, raw, without skin",
+      "amounts": {
+        "vitamin-a": 2,
+        "vitamin-b1": 0.019,
+        "vitamin-b2": 0.028,
+        "vitamin-b3": 0.091,
+        "vitamin-b5": 0.071,
+        "vitamin-b6": 0.037,
+        "vitamin-b9": 0,
+        "vitamin-b12": 0,
+        "vitamin-c": 4,
+        "vitamin-d": 0,
+        "vitamin-e": 0.05,
+        "vitamin-k": 0.6,
+        "calcium": 5,
+        "magnesium": 4,
+        "potassium": 90,
+        "sodium": 0,
+        "phosphorus": 11,
+        "iron": 0.07,
+        "zinc": 0.05,
+        "copper": 31,
+        "manganese": 0.038,
+        "selenium": 0
+      }
+    },
+    {
+      "id": "usda-9021",
+      "ndb": "9021",
+      "fdcId": 171697,
+      "name": "Абрикос, сырой",
+      "aliases": "абрикосы",
+      "description": "Apricots, raw",
+      "amounts": {
+        "vitamin-a": 96,
+        "vitamin-b1": 0.03,
+        "vitamin-b2": 0.04,
+        "vitamin-b3": 0.6,
+        "vitamin-b5": 0.24,
+        "vitamin-b6": 0.054,
+        "vitamin-b9": 9,
+        "vitamin-b12": 0,
+        "vitamin-c": 10,
+        "vitamin-d": 0,
+        "vitamin-e": 0.89,
+        "vitamin-k": 3.3,
+        "calcium": 13,
+        "magnesium": 10,
+        "potassium": 259,
+        "sodium": 1,
+        "phosphorus": 23,
+        "iron": 0.39,
+        "zinc": 0.2,
+        "copper": 78,
+        "manganese": 0.077,
+        "selenium": 0.1
+      }
+    },
+    {
+      "id": "usda-9032",
+      "ndb": "9032",
+      "fdcId": 173941,
+      "name": "Курага, обработанная диоксидом серы",
+      "aliases": "абрикос сушёный сухофрукты",
+      "description": "Apricots, dried, sulfured, uncooked",
+      "amounts": {
+        "vitamin-a": 180,
+        "vitamin-b1": 0.015,
+        "vitamin-b2": 0.074,
+        "vitamin-b3": 2.59,
+        "vitamin-b5": 0.516,
+        "vitamin-b6": 0.143,
+        "vitamin-b9": 10,
+        "vitamin-b12": 0,
+        "vitamin-c": 1,
+        "vitamin-d": 0,
+        "vitamin-e": 4.33,
+        "vitamin-k": 3.1,
+        "calcium": 55,
+        "magnesium": 32,
+        "potassium": 1160,
+        "sodium": 10,
+        "phosphorus": 71,
+        "iron": 2.66,
+        "zinc": 0.39,
+        "copper": 343,
+        "manganese": 0.235,
+        "selenium": 2.2
+      }
+    },
+    {
+      "id": "usda-9037",
+      "ndb": "9037",
+      "fdcId": 171705,
+      "name": "Авокадо, сырое",
+      "aliases": "",
+      "description": "Avocados, raw, all commercial varieties",
+      "amounts": {
+        "vitamin-a": 7,
+        "vitamin-b1": 0.067,
+        "vitamin-b2": 0.13,
+        "vitamin-b3": 1.74,
+        "vitamin-b5": 1.39,
+        "vitamin-b6": 0.257,
+        "vitamin-b9": 81,
+        "vitamin-b12": 0,
+        "vitamin-c": 10,
+        "vitamin-d": 0,
+        "vitamin-e": 2.07,
+        "vitamin-k": 21,
+        "calcium": 12,
+        "magnesium": 29,
+        "potassium": 485,
+        "sodium": 7,
+        "phosphorus": 52,
+        "iron": 0.55,
+        "zinc": 0.64,
+        "copper": 190,
+        "manganese": 0.142,
+        "selenium": 0.4,
+        "fluoride": 0.007
+      }
+    },
+    {
+      "id": "usda-9040",
+      "ndb": "9040",
+      "fdcId": 173944,
+      "name": "Банан, сырой",
+      "aliases": "бананы банана",
+      "description": "Bananas, raw",
+      "amounts": {
+        "vitamin-a": 3,
+        "vitamin-b1": 0.031,
+        "vitamin-b2": 0.073,
+        "vitamin-b3": 0.665,
+        "vitamin-b5": 0.334,
+        "vitamin-b6": 0.367,
+        "vitamin-b9": 20,
+        "vitamin-b12": 0,
+        "vitamin-c": 8.7,
+        "vitamin-d": 0,
+        "vitamin-e": 0.1,
+        "vitamin-k": 0.5,
+        "calcium": 5,
+        "magnesium": 27,
+        "potassium": 358,
+        "sodium": 1,
+        "phosphorus": 22,
+        "iron": 0.26,
+        "zinc": 0.15,
+        "copper": 78,
+        "manganese": 0.27,
+        "selenium": 1,
+        "fluoride": 0.0022
+      }
+    },
+    {
+      "id": "usda-9042",
+      "ndb": "9042",
+      "fdcId": 173946,
+      "name": "Ежевика, сырая",
+      "aliases": "ежевики",
+      "description": "Blackberries, raw",
+      "amounts": {
+        "vitamin-a": 11,
+        "vitamin-b1": 0.02,
+        "vitamin-b2": 0.026,
+        "vitamin-b3": 0.646,
+        "vitamin-b5": 0.276,
+        "vitamin-b6": 0.03,
+        "vitamin-b9": 25,
+        "vitamin-b12": 0,
+        "vitamin-c": 21,
+        "vitamin-d": 0,
+        "vitamin-e": 1.17,
+        "vitamin-k": 19.8,
+        "calcium": 29,
+        "magnesium": 20,
+        "potassium": 162,
+        "sodium": 1,
+        "phosphorus": 22,
+        "iron": 0.62,
+        "zinc": 0.53,
+        "copper": 165,
+        "manganese": 0.646,
+        "selenium": 0.4
+      }
+    },
+    {
+      "id": "usda-9050",
+      "ndb": "9050",
+      "fdcId": 171711,
+      "name": "Голубика, сырая",
+      "aliases": "голубики",
+      "description": "Blueberries, raw",
+      "amounts": {
+        "vitamin-a": 3,
+        "vitamin-b1": 0.037,
+        "vitamin-b2": 0.041,
+        "vitamin-b3": 0.418,
+        "vitamin-b5": 0.124,
+        "vitamin-b6": 0.052,
+        "vitamin-b9": 6,
+        "vitamin-b12": 0,
+        "vitamin-c": 9.7,
+        "vitamin-d": 0,
+        "vitamin-e": 0.57,
+        "vitamin-k": 19.3,
+        "calcium": 6,
+        "magnesium": 6,
+        "potassium": 77,
+        "sodium": 1,
+        "phosphorus": 12,
+        "iron": 0.28,
+        "zinc": 0.16,
+        "copper": 57,
+        "manganese": 0.336,
+        "selenium": 0.1
+      }
+    },
+    {
+      "id": "usda-9063",
+      "ndb": "9063",
+      "fdcId": 173954,
+      "name": "Вишня кислая, сырая",
+      "aliases": "вишни",
+      "description": "Cherries, sour, red, raw",
+      "amounts": {
+        "vitamin-a": 64,
+        "vitamin-b1": 0.03,
+        "vitamin-b2": 0.04,
+        "vitamin-b3": 0.4,
+        "vitamin-b5": 0.143,
+        "vitamin-b6": 0.044,
+        "vitamin-b9": 8,
+        "vitamin-b12": 0,
+        "vitamin-c": 10,
+        "vitamin-d": 0,
+        "vitamin-e": 0.07,
+        "vitamin-k": 2.1,
+        "calcium": 16,
+        "magnesium": 9,
+        "potassium": 173,
+        "sodium": 3,
+        "phosphorus": 15,
+        "iron": 0.32,
+        "zinc": 0.1,
+        "copper": 104,
+        "manganese": 0.112,
+        "selenium": 0
+      }
+    },
+    {
+      "id": "usda-9070",
+      "ndb": "9070",
+      "fdcId": 171719,
+      "name": "Черешня, сырая",
+      "aliases": "черешни",
+      "description": "Cherries, sweet, raw",
+      "amounts": {
+        "vitamin-a": 3,
+        "vitamin-b1": 0.027,
+        "vitamin-b2": 0.033,
+        "vitamin-b3": 0.154,
+        "vitamin-b5": 0.199,
+        "vitamin-b6": 0.049,
+        "vitamin-b9": 4,
+        "vitamin-b12": 0,
+        "vitamin-c": 7,
+        "vitamin-d": 0,
+        "vitamin-e": 0.07,
+        "vitamin-k": 2.1,
+        "calcium": 13,
+        "magnesium": 11,
+        "potassium": 222,
+        "sodium": 0,
+        "phosphorus": 21,
+        "iron": 0.36,
+        "zinc": 0.07,
+        "copper": 60,
+        "manganese": 0.07,
+        "selenium": 0,
+        "fluoride": 0.002
+      }
+    },
+    {
+      "id": "usda-9078",
+      "ndb": "9078",
+      "fdcId": 171722,
+      "name": "Клюква, сырая",
+      "aliases": "клюквы",
+      "description": "Cranberries, raw",
+      "amounts": {
+        "vitamin-a": 3,
+        "vitamin-b1": 0.012,
+        "vitamin-b2": 0.02,
+        "vitamin-b3": 0.101,
+        "vitamin-b5": 0.295,
+        "vitamin-b6": 0.057,
+        "vitamin-b9": 1,
+        "vitamin-b12": 0,
+        "vitamin-c": 14,
+        "vitamin-d": 0,
+        "vitamin-e": 1.32,
+        "vitamin-k": 5,
+        "calcium": 8,
+        "magnesium": 6,
+        "potassium": 80,
+        "sodium": 2,
+        "phosphorus": 11,
+        "iron": 0.23,
+        "zinc": 0.09,
+        "copper": 56,
+        "manganese": 0.267,
+        "selenium": 0.1
+      }
+    },
+    {
+      "id": "usda-9083",
+      "ndb": "9083",
+      "fdcId": 173963,
+      "name": "Смородина чёрная, сырая",
+      "aliases": "чёрной смородины",
+      "description": "Currants, european black, raw",
+      "amounts": {
+        "vitamin-a": 12,
+        "vitamin-b1": 0.05,
+        "vitamin-b2": 0.05,
+        "vitamin-b3": 0.3,
+        "vitamin-b5": 0.398,
+        "vitamin-b6": 0.066,
+        "vitamin-b12": 0,
+        "vitamin-c": 181,
+        "vitamin-e": 1,
+        "calcium": 55,
+        "magnesium": 24,
+        "potassium": 322,
+        "sodium": 2,
+        "phosphorus": 59,
+        "iron": 1.54,
+        "zinc": 0.27,
+        "copper": 86,
+        "manganese": 0.256
+      }
+    },
+    {
+      "id": "usda-9084",
+      "ndb": "9084",
+      "fdcId": 173964,
+      "name": "Смородина красная и белая, сырая",
+      "aliases": "красной белой смородины",
+      "description": "Currants, red and white, raw",
+      "amounts": {
+        "vitamin-a": 2,
+        "vitamin-b1": 0.04,
+        "vitamin-b2": 0.05,
+        "vitamin-b3": 0.1,
+        "vitamin-b5": 0.064,
+        "vitamin-b6": 0.07,
+        "vitamin-b9": 8,
+        "vitamin-b12": 0,
+        "vitamin-c": 41,
+        "vitamin-d": 0,
+        "vitamin-e": 0.1,
+        "vitamin-k": 11,
+        "calcium": 33,
+        "magnesium": 13,
+        "potassium": 275,
+        "sodium": 1,
+        "phosphorus": 44,
+        "iron": 1,
+        "zinc": 0.23,
+        "copper": 107,
+        "manganese": 0.186,
+        "selenium": 0.6
+      }
+    },
+    {
+      "id": "usda-9107",
+      "ndb": "9107",
+      "fdcId": 173030,
+      "name": "Крыжовник, сырой",
+      "aliases": "крыжовника",
+      "description": "Gooseberries, raw",
+      "amounts": {
+        "vitamin-a": 15,
+        "vitamin-b1": 0.04,
+        "vitamin-b2": 0.03,
+        "vitamin-b3": 0.3,
+        "vitamin-b5": 0.286,
+        "vitamin-b6": 0.08,
+        "vitamin-b9": 6,
+        "vitamin-b12": 0,
+        "vitamin-c": 27.7,
+        "vitamin-e": 0.37,
+        "calcium": 25,
+        "magnesium": 10,
+        "potassium": 198,
+        "sodium": 1,
+        "phosphorus": 27,
+        "iron": 0.31,
+        "zinc": 0.12,
+        "copper": 70,
+        "manganese": 0.144,
+        "selenium": 0.6
+      }
+    },
+    {
+      "id": "usda-9111",
+      "ndb": "9111",
+      "fdcId": 173033,
+      "name": "Грейпфрут, сырой",
+      "aliases": "",
+      "description": "Grapefruit, raw, pink and red and white, all areas",
+      "amounts": {
+        "vitamin-a": 46,
+        "vitamin-b1": 0.036,
+        "vitamin-b2": 0.02,
+        "vitamin-b3": 0.25,
+        "vitamin-b5": 0.283,
+        "vitamin-b6": 0.042,
+        "vitamin-b9": 10,
+        "vitamin-b12": 0,
+        "vitamin-c": 34.4,
+        "vitamin-d": 0,
+        "vitamin-e": 0.13,
+        "vitamin-k": 0,
+        "calcium": 12,
+        "magnesium": 8,
+        "potassium": 139,
+        "sodium": 0,
+        "phosphorus": 8,
+        "iron": 0.09,
+        "zinc": 0.07,
+        "copper": 47,
+        "manganese": 0.012,
+        "selenium": 0.3,
+        "fluoride": 0.001
+      }
+    },
+    {
+      "id": "usda-9132",
+      "ndb": "9132",
+      "fdcId": 174683,
+      "name": "Виноград красный или зелёный, сырой",
+      "aliases": "винограда",
+      "description": "Grapes, red or green (European type, such as Thompson seedless), raw",
+      "amounts": {
+        "vitamin-a": 3,
+        "vitamin-b1": 0.069,
+        "vitamin-b2": 0.07,
+        "vitamin-b3": 0.188,
+        "vitamin-b5": 0.05,
+        "vitamin-b6": 0.086,
+        "vitamin-b9": 2,
+        "vitamin-b12": 0,
+        "vitamin-c": 3.2,
+        "vitamin-d": 0,
+        "vitamin-e": 0.19,
+        "vitamin-k": 14.6,
+        "calcium": 10,
+        "magnesium": 7,
+        "potassium": 191,
+        "sodium": 2,
+        "phosphorus": 20,
+        "iron": 0.36,
+        "zinc": 0.07,
+        "copper": 127,
+        "manganese": 0.071,
+        "selenium": 0.1,
+        "fluoride": 0.0078
+      }
+    },
+    {
+      "id": "usda-9148",
+      "ndb": "9148",
+      "fdcId": 168153,
+      "name": "Киви зелёный, сырой",
+      "aliases": "",
+      "description": "Kiwifruit, green, raw",
+      "amounts": {
+        "vitamin-a": 4,
+        "vitamin-b1": 0.027,
+        "vitamin-b2": 0.025,
+        "vitamin-b3": 0.341,
+        "vitamin-b5": 0.183,
+        "vitamin-b6": 0.063,
+        "vitamin-b9": 25,
+        "vitamin-b12": 0,
+        "vitamin-c": 92.7,
+        "vitamin-d": 0,
+        "vitamin-e": 1.46,
+        "vitamin-k": 40.3,
+        "calcium": 34,
+        "magnesium": 17,
+        "potassium": 312,
+        "sodium": 3,
+        "phosphorus": 34,
+        "iron": 0.31,
+        "zinc": 0.14,
+        "copper": 130,
+        "manganese": 0.098,
+        "selenium": 0.2
+      }
+    },
+    {
+      "id": "usda-9150",
+      "ndb": "9150",
+      "fdcId": 167746,
+      "name": "Лимон без кожуры, сырой",
+      "aliases": "лимона",
+      "description": "Lemons, raw, without peel",
+      "amounts": {
+        "vitamin-a": 1,
+        "vitamin-b1": 0.04,
+        "vitamin-b2": 0.02,
+        "vitamin-b3": 0.1,
+        "vitamin-b5": 0.19,
+        "vitamin-b6": 0.08,
+        "vitamin-b9": 11,
+        "vitamin-b12": 0,
+        "vitamin-c": 53,
+        "vitamin-d": 0,
+        "vitamin-e": 0.15,
+        "vitamin-k": 0,
+        "calcium": 26,
+        "magnesium": 8,
+        "potassium": 138,
+        "sodium": 2,
+        "phosphorus": 16,
+        "iron": 0.6,
+        "zinc": 0.06,
+        "copper": 37,
+        "manganese": 0.03,
+        "selenium": 0.4
+      }
+    },
+    {
+      "id": "usda-9176",
+      "ndb": "9176",
+      "fdcId": 169910,
+      "name": "Манго, сырое",
+      "aliases": "",
+      "description": "Mangos, raw",
+      "amounts": {
+        "vitamin-a": 54,
+        "vitamin-b1": 0.028,
+        "vitamin-b2": 0.038,
+        "vitamin-b3": 0.669,
+        "vitamin-b5": 0.197,
+        "vitamin-b6": 0.119,
+        "vitamin-b9": 43,
+        "vitamin-b12": 0,
+        "vitamin-c": 36.4,
+        "vitamin-d": 0,
+        "vitamin-e": 0.9,
+        "vitamin-k": 4.2,
+        "calcium": 11,
+        "magnesium": 10,
+        "potassium": 168,
+        "sodium": 1,
+        "phosphorus": 14,
+        "iron": 0.16,
+        "zinc": 0.09,
+        "copper": 111,
+        "manganese": 0.063,
+        "selenium": 0.6
+      }
+    },
+    {
+      "id": "usda-9181",
+      "ndb": "9181",
+      "fdcId": 169092,
+      "name": "Дыня канталупа, сырая",
+      "aliases": "дыни",
+      "description": "Melons, cantaloupe, raw",
+      "amounts": {
+        "vitamin-a": 169,
+        "vitamin-b1": 0.041,
+        "vitamin-b2": 0.019,
+        "vitamin-b3": 0.734,
+        "vitamin-b5": 0.105,
+        "vitamin-b6": 0.072,
+        "vitamin-b9": 21,
+        "vitamin-b12": 0,
+        "vitamin-c": 36.7,
+        "vitamin-d": 0,
+        "vitamin-e": 0.05,
+        "vitamin-k": 2.5,
+        "calcium": 9,
+        "magnesium": 12,
+        "potassium": 267,
+        "sodium": 16,
+        "phosphorus": 15,
+        "iron": 0.21,
+        "zinc": 0.18,
+        "copper": 41,
+        "manganese": 0.041,
+        "selenium": 0.4,
+        "fluoride": 0.001
+      }
+    },
+    {
+      "id": "usda-9200",
+      "ndb": "9200",
+      "fdcId": 169097,
+      "name": "Апельсин, сырой",
+      "aliases": "апельсины апельсина",
+      "description": "Oranges, raw, all commercial varieties",
+      "amounts": {
+        "vitamin-a": 11,
+        "vitamin-b1": 0.087,
+        "vitamin-b2": 0.04,
+        "vitamin-b3": 0.282,
+        "vitamin-b5": 0.25,
+        "vitamin-b6": 0.06,
+        "vitamin-b9": 30,
+        "vitamin-b12": 0,
+        "vitamin-c": 53.2,
+        "vitamin-d": 0,
+        "vitamin-e": 0.18,
+        "vitamin-k": 0,
+        "calcium": 40,
+        "magnesium": 10,
+        "potassium": 181,
+        "sodium": 0,
+        "phosphorus": 14,
+        "iron": 0.1,
+        "zinc": 0.07,
+        "copper": 45,
+        "manganese": 0.025,
+        "selenium": 0.5
+      }
+    },
+    {
+      "id": "usda-9218",
+      "ndb": "9218",
+      "fdcId": 169105,
+      "name": "Мандарин, сырой",
+      "aliases": "мандарины",
+      "description": "Tangerines, (mandarin oranges), raw",
+      "amounts": {
+        "vitamin-a": 34,
+        "vitamin-b1": 0.058,
+        "vitamin-b2": 0.036,
+        "vitamin-b3": 0.376,
+        "vitamin-b5": 0.216,
+        "vitamin-b6": 0.078,
+        "vitamin-b9": 16,
+        "vitamin-b12": 0,
+        "vitamin-c": 26.7,
+        "vitamin-d": 0,
+        "vitamin-e": 0.2,
+        "vitamin-k": 0,
+        "calcium": 37,
+        "magnesium": 12,
+        "potassium": 166,
+        "sodium": 2,
+        "phosphorus": 20,
+        "iron": 0.15,
+        "zinc": 0.07,
+        "copper": 42,
+        "manganese": 0.039,
+        "selenium": 0.1
+      }
+    },
+    {
+      "id": "usda-9236",
+      "ndb": "9236",
+      "fdcId": 169928,
+      "name": "Персик с жёлтой мякотью, сырой",
+      "aliases": "персики",
+      "description": "Peaches, yellow, raw",
+      "amounts": {
+        "vitamin-a": 16,
+        "vitamin-b1": 0.024,
+        "vitamin-b2": 0.031,
+        "vitamin-b3": 0.806,
+        "vitamin-b5": 0.153,
+        "vitamin-b6": 0.025,
+        "vitamin-b9": 4,
+        "vitamin-b12": 0,
+        "vitamin-c": 6.6,
+        "vitamin-d": 0,
+        "vitamin-e": 0.73,
+        "vitamin-k": 2.6,
+        "calcium": 6,
+        "magnesium": 9,
+        "potassium": 190,
+        "sodium": 0,
+        "phosphorus": 20,
+        "iron": 0.25,
+        "zinc": 0.17,
+        "copper": 68,
+        "manganese": 0.061,
+        "selenium": 0.1,
+        "fluoride": 0.004
+      }
+    },
+    {
+      "id": "usda-9252",
+      "ndb": "9252",
+      "fdcId": 169118,
+      "name": "Груша, сырая",
+      "aliases": "груши",
+      "description": "Pears, raw",
+      "amounts": {
+        "vitamin-a": 1,
+        "vitamin-b1": 0.012,
+        "vitamin-b2": 0.026,
+        "vitamin-b3": 0.161,
+        "vitamin-b5": 0.049,
+        "vitamin-b6": 0.029,
+        "vitamin-b9": 7,
+        "vitamin-b12": 0,
+        "vitamin-c": 4.3,
+        "vitamin-d": 0,
+        "vitamin-e": 0.12,
+        "vitamin-k": 4.4,
+        "calcium": 9,
+        "magnesium": 7,
+        "potassium": 116,
+        "sodium": 1,
+        "phosphorus": 12,
+        "iron": 0.18,
+        "zinc": 0.1,
+        "copper": 82,
+        "manganese": 0.048,
+        "selenium": 0.1,
+        "fluoride": 0.0022
+      }
+    },
+    {
+      "id": "usda-9266",
+      "ndb": "9266",
+      "fdcId": 169124,
+      "name": "Ананас, сырой",
+      "aliases": "",
+      "description": "Pineapple, raw, all varieties",
+      "amounts": {
+        "vitamin-a": 3,
+        "vitamin-b1": 0.079,
+        "vitamin-b2": 0.032,
+        "vitamin-b3": 0.5,
+        "vitamin-b5": 0.213,
+        "vitamin-b6": 0.112,
+        "vitamin-b9": 18,
+        "vitamin-b12": 0,
+        "vitamin-c": 47.8,
+        "vitamin-d": 0,
+        "vitamin-e": 0.02,
+        "vitamin-k": 0.7,
+        "calcium": 13,
+        "magnesium": 12,
+        "potassium": 109,
+        "sodium": 1,
+        "phosphorus": 8,
+        "iron": 0.29,
+        "zinc": 0.12,
+        "copper": 110,
+        "manganese": 0.927,
+        "selenium": 0.1
+      }
+    },
+    {
+      "id": "usda-9279",
+      "ndb": "9279",
+      "fdcId": 169949,
+      "name": "Слива, сырая",
+      "aliases": "сливы",
+      "description": "Plums, raw",
+      "amounts": {
+        "vitamin-a": 17,
+        "vitamin-b1": 0.028,
+        "vitamin-b2": 0.026,
+        "vitamin-b3": 0.417,
+        "vitamin-b5": 0.135,
+        "vitamin-b6": 0.029,
+        "vitamin-b9": 5,
+        "vitamin-b12": 0,
+        "vitamin-c": 9.5,
+        "vitamin-d": 0,
+        "vitamin-e": 0.26,
+        "vitamin-k": 6.4,
+        "calcium": 6,
+        "magnesium": 7,
+        "potassium": 157,
+        "sodium": 0,
+        "phosphorus": 16,
+        "iron": 0.17,
+        "zinc": 0.1,
+        "copper": 57,
+        "manganese": 0.052,
+        "selenium": 0,
+        "fluoride": 0.002
+      }
+    },
+    {
+      "id": "usda-9291",
+      "ndb": "9291",
+      "fdcId": 168162,
+      "name": "Чернослив, сушёный",
+      "aliases": "слива сухофрукты",
+      "description": "Plums, dried (prunes), uncooked",
+      "amounts": {
+        "vitamin-a": 39,
+        "vitamin-b1": 0.051,
+        "vitamin-b2": 0.186,
+        "vitamin-b3": 1.88,
+        "vitamin-b5": 0.422,
+        "vitamin-b6": 0.205,
+        "vitamin-b9": 4,
+        "vitamin-b12": 0,
+        "vitamin-c": 0.6,
+        "vitamin-d": 0,
+        "vitamin-e": 0.43,
+        "vitamin-k": 59.5,
+        "calcium": 43,
+        "magnesium": 41,
+        "potassium": 732,
+        "sodium": 2,
+        "phosphorus": 69,
+        "iron": 0.93,
+        "zinc": 0.44,
+        "copper": 281,
+        "manganese": 0.299,
+        "selenium": 0.3,
+        "fluoride": 0.004
+      }
+    },
+    {
+      "id": "usda-9302",
+      "ndb": "9302",
+      "fdcId": 167755,
+      "name": "Малина, сырая",
+      "aliases": "малины малину",
+      "description": "Raspberries, raw",
+      "amounts": {
+        "vitamin-a": 2,
+        "vitamin-b1": 0.032,
+        "vitamin-b2": 0.038,
+        "vitamin-b3": 0.598,
+        "vitamin-b5": 0.329,
+        "vitamin-b6": 0.055,
+        "vitamin-b9": 21,
+        "vitamin-b12": 0,
+        "vitamin-c": 26.2,
+        "vitamin-d": 0,
+        "vitamin-e": 0.87,
+        "vitamin-k": 7.8,
+        "calcium": 25,
+        "magnesium": 22,
+        "potassium": 151,
+        "sodium": 1,
+        "phosphorus": 29,
+        "iron": 0.69,
+        "zinc": 0.42,
+        "copper": 90,
+        "manganese": 0.67,
+        "selenium": 0.2
+      }
+    },
+    {
+      "id": "usda-9316",
+      "ndb": "9316",
+      "fdcId": 167762,
+      "name": "Клубника, сырая",
+      "aliases": "клубники земляника садовая",
+      "description": "Strawberries, raw",
+      "amounts": {
+        "vitamin-a": 1,
+        "vitamin-b1": 0.024,
+        "vitamin-b2": 0.022,
+        "vitamin-b3": 0.386,
+        "vitamin-b5": 0.125,
+        "vitamin-b6": 0.047,
+        "vitamin-b9": 24,
+        "vitamin-b12": 0,
+        "vitamin-c": 58.8,
+        "vitamin-d": 0,
+        "vitamin-e": 0.29,
+        "vitamin-k": 2.2,
+        "calcium": 16,
+        "magnesium": 13,
+        "potassium": 153,
+        "sodium": 1,
+        "phosphorus": 24,
+        "iron": 0.41,
+        "zinc": 0.14,
+        "copper": 48,
+        "manganese": 0.386,
+        "selenium": 0.4,
+        "fluoride": 0.0044
+      }
+    },
+    {
+      "id": "usda-9326",
+      "ndb": "9326",
+      "fdcId": 167765,
+      "name": "Арбуз, сырой",
+      "aliases": "арбуза",
+      "description": "Watermelon, raw",
+      "amounts": {
+        "vitamin-a": 28,
+        "vitamin-b1": 0.033,
+        "vitamin-b2": 0.021,
+        "vitamin-b3": 0.178,
+        "vitamin-b5": 0.221,
+        "vitamin-b6": 0.045,
+        "vitamin-b9": 3,
+        "vitamin-b12": 0,
+        "vitamin-c": 8.1,
+        "vitamin-d": 0,
+        "vitamin-e": 0.05,
+        "vitamin-k": 0.1,
+        "calcium": 7,
+        "magnesium": 10,
+        "potassium": 112,
+        "sodium": 1,
+        "phosphorus": 11,
+        "iron": 0.24,
+        "zinc": 0.1,
+        "copper": 42,
+        "manganese": 0.038,
+        "selenium": 0.4,
+        "fluoride": 0.0015
+      }
+    },
+    {
+      "id": "usda-9421",
+      "ndb": "9421",
+      "fdcId": 168191,
+      "name": "Финики меджул",
+      "aliases": "финик сухофрукты",
+      "description": "Dates, medjool",
+      "amounts": {
+        "vitamin-a": 7,
+        "vitamin-b1": 0.05,
+        "vitamin-b2": 0.06,
+        "vitamin-b3": 1.61,
+        "vitamin-b5": 0.805,
+        "vitamin-b6": 0.249,
+        "vitamin-b9": 15,
+        "vitamin-c": 0,
+        "vitamin-d": 0,
+        "vitamin-k": 2.7,
+        "calcium": 64,
+        "magnesium": 54,
+        "potassium": 696,
+        "sodium": 1,
+        "phosphorus": 62,
+        "iron": 0.9,
+        "zinc": 0.44,
+        "copper": 362,
+        "manganese": 0.296
+      }
+    },
+    {
+      "id": "usda-11011",
+      "ndb": "11011",
+      "fdcId": 168389,
+      "name": "Спаржа, сырая",
+      "aliases": "",
+      "description": "Asparagus, raw",
+      "amounts": {
+        "vitamin-a": 38,
+        "vitamin-b1": 0.143,
+        "vitamin-b2": 0.141,
+        "vitamin-b3": 0.978,
+        "vitamin-b5": 0.274,
+        "vitamin-b6": 0.091,
+        "vitamin-b9": 52,
+        "vitamin-b12": 0,
+        "vitamin-c": 5.6,
+        "vitamin-d": 0,
+        "vitamin-e": 1.13,
+        "vitamin-k": 41.6,
+        "calcium": 24,
+        "magnesium": 14,
+        "potassium": 202,
+        "sodium": 2,
+        "phosphorus": 52,
+        "iron": 2.14,
+        "zinc": 0.54,
+        "copper": 189,
+        "manganese": 0.158,
+        "selenium": 2.3
+      }
+    },
+    {
+      "id": "usda-11080",
+      "ndb": "11080",
+      "fdcId": 169145,
+      "name": "Свёкла, сырая",
+      "aliases": "свекла свёклы",
+      "description": "Beets, raw",
+      "amounts": {
+        "vitamin-a": 2,
+        "vitamin-b1": 0.031,
+        "vitamin-b2": 0.04,
+        "vitamin-b3": 0.334,
+        "vitamin-b5": 0.155,
+        "vitamin-b6": 0.067,
+        "vitamin-b9": 109,
+        "vitamin-b12": 0,
+        "vitamin-c": 4.9,
+        "vitamin-d": 0,
+        "vitamin-e": 0.04,
+        "vitamin-k": 0.2,
+        "calcium": 16,
+        "magnesium": 23,
+        "potassium": 325,
+        "sodium": 78,
+        "phosphorus": 40,
+        "iron": 0.8,
+        "zinc": 0.35,
+        "copper": 75,
+        "manganese": 0.329,
+        "selenium": 0.7
+      }
+    },
+    {
+      "id": "usda-11081",
+      "ndb": "11081",
+      "fdcId": 169146,
+      "name": "Свёкла, варёная, без отвара",
+      "aliases": "свекла свёклы",
+      "description": "Beets, cooked, boiled, drained",
+      "amounts": {
+        "vitamin-a": 2,
+        "vitamin-b1": 0.027,
+        "vitamin-b2": 0.04,
+        "vitamin-b3": 0.331,
+        "vitamin-b5": 0.145,
+        "vitamin-b6": 0.067,
+        "vitamin-b9": 80,
+        "vitamin-b12": 0,
+        "vitamin-c": 3.6,
+        "vitamin-d": 0,
+        "vitamin-e": 0.04,
+        "vitamin-k": 0.2,
+        "calcium": 16,
+        "magnesium": 23,
+        "potassium": 305,
+        "sodium": 77,
+        "phosphorus": 38,
+        "iron": 0.79,
+        "zinc": 0.35,
+        "copper": 74,
+        "manganese": 0.326,
+        "selenium": 0.7
+      }
+    },
+    {
+      "id": "usda-11090",
+      "ndb": "11090",
+      "fdcId": 170379,
+      "name": "Брокколи, сырая",
+      "aliases": "капуста",
+      "description": "Broccoli, raw",
+      "amounts": {
+        "vitamin-a": 31,
+        "vitamin-b1": 0.071,
+        "vitamin-b2": 0.117,
+        "vitamin-b3": 0.639,
+        "vitamin-b5": 0.573,
+        "vitamin-b6": 0.175,
+        "vitamin-b9": 63,
+        "vitamin-b12": 0,
+        "vitamin-c": 89.2,
+        "vitamin-d": 0,
+        "vitamin-e": 0.78,
+        "vitamin-k": 102,
+        "calcium": 47,
+        "magnesium": 21,
+        "potassium": 316,
+        "sodium": 33,
+        "phosphorus": 66,
+        "iron": 0.73,
+        "zinc": 0.41,
+        "copper": 49,
+        "manganese": 0.21,
+        "selenium": 2.5
+      }
+    },
+    {
+      "id": "usda-11109",
+      "ndb": "11109",
+      "fdcId": 169975,
+      "name": "Капуста белокочанная, сырая",
+      "aliases": "капусты",
+      "description": "Cabbage, raw",
+      "amounts": {
+        "vitamin-a": 5,
+        "vitamin-b1": 0.061,
+        "vitamin-b2": 0.04,
+        "vitamin-b3": 0.234,
+        "vitamin-b5": 0.212,
+        "vitamin-b6": 0.124,
+        "vitamin-b9": 43,
+        "vitamin-b12": 0,
+        "vitamin-c": 36.6,
+        "vitamin-d": 0,
+        "vitamin-e": 0.15,
+        "vitamin-k": 76,
+        "calcium": 40,
+        "magnesium": 12,
+        "potassium": 170,
+        "sodium": 18,
+        "phosphorus": 26,
+        "iron": 0.47,
+        "zinc": 0.18,
+        "copper": 19,
+        "manganese": 0.16,
+        "selenium": 0.3,
+        "fluoride": 0.001
+      }
+    },
+    {
+      "id": "usda-11112",
+      "ndb": "11112",
+      "fdcId": 169977,
+      "name": "Капуста краснокочанная, сырая",
+      "aliases": "капусты",
+      "description": "Cabbage, red, raw",
+      "amounts": {
+        "vitamin-a": 56,
+        "vitamin-b1": 0.064,
+        "vitamin-b2": 0.069,
+        "vitamin-b3": 0.418,
+        "vitamin-b5": 0.147,
+        "vitamin-b6": 0.209,
+        "vitamin-b9": 18,
+        "vitamin-b12": 0,
+        "vitamin-c": 57,
+        "vitamin-d": 0,
+        "vitamin-e": 0.11,
+        "vitamin-k": 38.2,
+        "calcium": 45,
+        "magnesium": 16,
+        "potassium": 243,
+        "sodium": 27,
+        "phosphorus": 30,
+        "iron": 0.8,
+        "zinc": 0.22,
+        "copper": 17,
+        "manganese": 0.243,
+        "selenium": 0.6
+      }
+    },
+    {
+      "id": "usda-11119",
+      "ndb": "11119",
+      "fdcId": 169979,
+      "name": "Капуста пекинская, сырая",
+      "aliases": "капусты",
+      "description": "Cabbage, chinese (pe-tsai), raw",
+      "amounts": {
+        "vitamin-a": 16,
+        "vitamin-b1": 0.04,
+        "vitamin-b2": 0.05,
+        "vitamin-b3": 0.4,
+        "vitamin-b5": 0.105,
+        "vitamin-b6": 0.232,
+        "vitamin-b9": 79,
+        "vitamin-b12": 0,
+        "vitamin-c": 27,
+        "vitamin-d": 0,
+        "vitamin-e": 0.12,
+        "vitamin-k": 42.9,
+        "calcium": 77,
+        "magnesium": 13,
+        "potassium": 238,
+        "sodium": 9,
+        "phosphorus": 29,
+        "iron": 0.31,
+        "zinc": 0.23,
+        "copper": 36,
+        "manganese": 0.19,
+        "selenium": 0.6
+      }
+    },
+    {
+      "id": "usda-11124",
+      "ndb": "11124",
+      "fdcId": 170393,
+      "name": "Морковь, сырая",
+      "aliases": "моркови",
+      "description": "Carrots, raw",
+      "amounts": {
+        "vitamin-a": 835,
+        "vitamin-b1": 0.066,
+        "vitamin-b2": 0.058,
+        "vitamin-b3": 0.983,
+        "vitamin-b5": 0.273,
+        "vitamin-b6": 0.138,
+        "vitamin-b9": 19,
+        "vitamin-b12": 0,
+        "vitamin-c": 5.9,
+        "vitamin-d": 0,
+        "vitamin-e": 0.66,
+        "vitamin-k": 13.2,
+        "calcium": 33,
+        "magnesium": 12,
+        "potassium": 320,
+        "sodium": 69,
+        "phosphorus": 35,
+        "iron": 0.3,
+        "zinc": 0.24,
+        "copper": 45,
+        "manganese": 0.143,
+        "selenium": 0.1,
+        "fluoride": 0.0032
+      }
+    },
+    {
+      "id": "usda-11135",
+      "ndb": "11135",
+      "fdcId": 169986,
+      "name": "Капуста цветная, сырая",
+      "aliases": "капусты",
+      "description": "Cauliflower, raw",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0.05,
+        "vitamin-b2": 0.06,
+        "vitamin-b3": 0.507,
+        "vitamin-b5": 0.667,
+        "vitamin-b6": 0.184,
+        "vitamin-b9": 57,
+        "vitamin-b12": 0,
+        "vitamin-c": 48.2,
+        "vitamin-d": 0,
+        "vitamin-e": 0.08,
+        "vitamin-k": 15.5,
+        "calcium": 22,
+        "magnesium": 15,
+        "potassium": 299,
+        "sodium": 30,
+        "phosphorus": 44,
+        "iron": 0.42,
+        "zinc": 0.27,
+        "copper": 39,
+        "manganese": 0.155,
+        "selenium": 0.6,
+        "fluoride": 0.001
+      }
+    },
+    {
+      "id": "usda-11143",
+      "ndb": "11143",
+      "fdcId": 169988,
+      "name": "Сельдерей, сырой",
+      "aliases": "стебли",
+      "description": "Celery, raw",
+      "amounts": {
+        "vitamin-a": 22,
+        "vitamin-b1": 0.021,
+        "vitamin-b2": 0.057,
+        "vitamin-b3": 0.32,
+        "vitamin-b5": 0.246,
+        "vitamin-b6": 0.074,
+        "vitamin-b9": 36,
+        "vitamin-b12": 0,
+        "vitamin-c": 3.1,
+        "vitamin-d": 0,
+        "vitamin-e": 0.27,
+        "vitamin-k": 29.3,
+        "calcium": 40,
+        "magnesium": 11,
+        "potassium": 260,
+        "sodium": 80,
+        "phosphorus": 24,
+        "iron": 0.2,
+        "zinc": 0.13,
+        "copper": 35,
+        "manganese": 0.103,
+        "selenium": 0.4,
+        "fluoride": 0.004
+      }
+    },
+    {
+      "id": "usda-11167",
+      "ndb": "11167",
+      "fdcId": 169998,
+      "name": "Кукуруза сладкая жёлтая, сырая",
+      "aliases": "зёрна",
+      "description": "Corn, sweet, yellow, raw",
+      "amounts": {
+        "vitamin-a": 9,
+        "vitamin-b1": 0.155,
+        "vitamin-b2": 0.055,
+        "vitamin-b3": 1.77,
+        "vitamin-b5": 0.717,
+        "vitamin-b6": 0.093,
+        "vitamin-b9": 42,
+        "vitamin-b12": 0,
+        "vitamin-c": 6.8,
+        "vitamin-d": 0,
+        "vitamin-e": 0.07,
+        "vitamin-k": 0.3,
+        "calcium": 2,
+        "magnesium": 37,
+        "potassium": 270,
+        "sodium": 15,
+        "phosphorus": 89,
+        "iron": 0.52,
+        "zinc": 0.46,
+        "copper": 54,
+        "manganese": 0.163,
+        "selenium": 0.6
+      }
+    },
+    {
+      "id": "usda-11205",
+      "ndb": "11205",
+      "fdcId": 168409,
+      "name": "Огурец с кожурой, сырой",
+      "aliases": "огурцы огурца",
+      "description": "Cucumber, with peel, raw",
+      "amounts": {
+        "vitamin-a": 5,
+        "vitamin-b1": 0.027,
+        "vitamin-b2": 0.033,
+        "vitamin-b3": 0.098,
+        "vitamin-b5": 0.259,
+        "vitamin-b6": 0.04,
+        "vitamin-b9": 7,
+        "vitamin-b12": 0,
+        "vitamin-c": 2.8,
+        "vitamin-d": 0,
+        "vitamin-e": 0.03,
+        "vitamin-k": 16.4,
+        "calcium": 16,
+        "magnesium": 13,
+        "potassium": 147,
+        "sodium": 2,
+        "phosphorus": 24,
+        "iron": 0.28,
+        "zinc": 0.2,
+        "copper": 41,
+        "manganese": 0.079,
+        "selenium": 0.3,
+        "fluoride": 0.0013
+      }
+    },
+    {
+      "id": "usda-11209",
+      "ndb": "11209",
+      "fdcId": 169228,
+      "name": "Баклажан, сырой",
+      "aliases": "баклажаны",
+      "description": "Eggplant, raw",
+      "amounts": {
+        "vitamin-a": 1,
+        "vitamin-b1": 0.039,
+        "vitamin-b2": 0.037,
+        "vitamin-b3": 0.649,
+        "vitamin-b5": 0.281,
+        "vitamin-b6": 0.084,
+        "vitamin-b9": 22,
+        "vitamin-b12": 0,
+        "vitamin-c": 2.2,
+        "vitamin-d": 0,
+        "vitamin-e": 0.3,
+        "vitamin-k": 3.5,
+        "calcium": 9,
+        "magnesium": 14,
+        "potassium": 229,
+        "sodium": 2,
+        "phosphorus": 24,
+        "iron": 0.23,
+        "zinc": 0.16,
+        "copper": 81,
+        "manganese": 0.232,
+        "selenium": 0.3
+      }
+    },
+    {
+      "id": "usda-11215",
+      "ndb": "11215",
+      "fdcId": 169230,
+      "name": "Чеснок, сырой",
+      "aliases": "чеснока",
+      "description": "Garlic, raw",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0.2,
+        "vitamin-b2": 0.11,
+        "vitamin-b3": 0.7,
+        "vitamin-b5": 0.596,
+        "vitamin-b6": 1.24,
+        "vitamin-b9": 3,
+        "vitamin-b12": 0,
+        "vitamin-c": 31.2,
+        "vitamin-d": 0,
+        "vitamin-e": 0.08,
+        "vitamin-k": 1.7,
+        "calcium": 181,
+        "magnesium": 25,
+        "potassium": 401,
+        "sodium": 17,
+        "phosphorus": 153,
+        "iron": 1.7,
+        "zinc": 1.16,
+        "copper": 299,
+        "manganese": 1.67,
+        "selenium": 14.2
+      }
+    },
+    {
+      "id": "usda-11251",
+      "ndb": "11251",
+      "fdcId": 169247,
+      "name": "Салат ромэн, сырой",
+      "aliases": "романо",
+      "description": "Lettuce, cos or romaine, raw",
+      "amounts": {
+        "vitamin-a": 436,
+        "vitamin-b1": 0.072,
+        "vitamin-b2": 0.067,
+        "vitamin-b3": 0.313,
+        "vitamin-b5": 0.142,
+        "vitamin-b6": 0.074,
+        "vitamin-b9": 136,
+        "vitamin-b12": 0,
+        "vitamin-c": 4,
+        "vitamin-d": 0,
+        "vitamin-e": 0.13,
+        "vitamin-k": 102,
+        "calcium": 33,
+        "magnesium": 14,
+        "potassium": 247,
+        "sodium": 8,
+        "phosphorus": 30,
+        "iron": 0.97,
+        "zinc": 0.23,
+        "copper": 48,
+        "manganese": 0.155,
+        "selenium": 0.4
+      }
+    },
+    {
+      "id": "usda-11252",
+      "ndb": "11252",
+      "fdcId": 169248,
+      "name": "Салат айсберг, сырой",
+      "aliases": "",
+      "description": "Lettuce, iceberg (includes crisphead types), raw",
+      "amounts": {
+        "vitamin-a": 25,
+        "vitamin-b1": 0.041,
+        "vitamin-b2": 0.025,
+        "vitamin-b3": 0.123,
+        "vitamin-b5": 0.091,
+        "vitamin-b6": 0.042,
+        "vitamin-b9": 29,
+        "vitamin-b12": 0,
+        "vitamin-c": 2.8,
+        "vitamin-d": 0,
+        "vitamin-e": 0.18,
+        "vitamin-k": 24.1,
+        "calcium": 18,
+        "magnesium": 7,
+        "potassium": 141,
+        "sodium": 10,
+        "phosphorus": 20,
+        "iron": 0.41,
+        "zinc": 0.15,
+        "copper": 25,
+        "manganese": 0.125,
+        "selenium": 0.1
+      }
+    },
+    {
+      "id": "usda-11260",
+      "ndb": "11260",
+      "fdcId": 169251,
+      "name": "Шампиньоны белые, сырые",
+      "aliases": "грибы",
+      "description": "Mushrooms, white, raw",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0.081,
+        "vitamin-b2": 0.402,
+        "vitamin-b3": 3.61,
+        "vitamin-b5": 1.5,
+        "vitamin-b6": 0.104,
+        "vitamin-b9": 17,
+        "vitamin-b12": 0.04,
+        "vitamin-c": 2.1,
+        "vitamin-d": 0.2,
+        "vitamin-e": 0.01,
+        "vitamin-k": 0,
+        "calcium": 3,
+        "magnesium": 9,
+        "potassium": 318,
+        "sodium": 5,
+        "phosphorus": 86,
+        "iron": 0.5,
+        "zinc": 0.52,
+        "copper": 318,
+        "manganese": 0.047,
+        "selenium": 9.3
+      }
+    },
+    {
+      "id": "usda-11282",
+      "ndb": "11282",
+      "fdcId": 170000,
+      "name": "Лук репчатый, сырой",
+      "aliases": "лука",
+      "description": "Onions, raw",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0.046,
+        "vitamin-b2": 0.027,
+        "vitamin-b3": 0.116,
+        "vitamin-b5": 0.123,
+        "vitamin-b6": 0.12,
+        "vitamin-b9": 19,
+        "vitamin-b12": 0,
+        "vitamin-c": 7.4,
+        "vitamin-d": 0,
+        "vitamin-e": 0.02,
+        "vitamin-k": 0.4,
+        "calcium": 23,
+        "magnesium": 10,
+        "potassium": 146,
+        "sodium": 4,
+        "phosphorus": 29,
+        "iron": 0.21,
+        "zinc": 0.17,
+        "copper": 39,
+        "manganese": 0.129,
+        "selenium": 0.5,
+        "fluoride": 0.0011
+      }
+    },
+    {
+      "id": "usda-11291",
+      "ndb": "11291",
+      "fdcId": 170005,
+      "name": "Лук зелёный с луковицей, сырой",
+      "aliases": "перья",
+      "description": "Onions, spring or scallions (includes tops and bulb), raw",
+      "amounts": {
+        "vitamin-a": 50,
+        "vitamin-b1": 0.055,
+        "vitamin-b2": 0.08,
+        "vitamin-b3": 0.525,
+        "vitamin-b5": 0.075,
+        "vitamin-b6": 0.061,
+        "vitamin-b9": 64,
+        "vitamin-b12": 0,
+        "vitamin-c": 18.8,
+        "vitamin-d": 0,
+        "vitamin-e": 0.55,
+        "vitamin-k": 207,
+        "calcium": 72,
+        "magnesium": 20,
+        "potassium": 276,
+        "sodium": 16,
+        "phosphorus": 37,
+        "iron": 1.48,
+        "zinc": 0.39,
+        "copper": 83,
+        "manganese": 0.16,
+        "selenium": 0.6
+      }
+    },
+    {
+      "id": "usda-11297",
+      "ndb": "11297",
+      "fdcId": 170416,
+      "name": "Петрушка, свежая",
+      "aliases": "петрушки зелень",
+      "description": "Parsley, fresh",
+      "amounts": {
+        "vitamin-a": 421,
+        "vitamin-b1": 0.086,
+        "vitamin-b2": 0.098,
+        "vitamin-b3": 1.31,
+        "vitamin-b5": 0.4,
+        "vitamin-b6": 0.09,
+        "vitamin-b9": 152,
+        "vitamin-b12": 0,
+        "vitamin-c": 133,
+        "vitamin-d": 0,
+        "vitamin-e": 0.75,
+        "vitamin-k": 1640,
+        "calcium": 138,
+        "magnesium": 50,
+        "potassium": 554,
+        "sodium": 56,
+        "phosphorus": 58,
+        "iron": 6.2,
+        "zinc": 1.07,
+        "copper": 149,
+        "manganese": 0.16,
+        "selenium": 0.1
+      }
+    },
+    {
+      "id": "usda-2045",
+      "ndb": "2045",
+      "fdcId": 172233,
+      "name": "Укроп, свежий",
+      "aliases": "укропа зелень",
+      "description": "Dill weed, fresh",
+      "amounts": {
+        "vitamin-a": 386,
+        "vitamin-b1": 0.058,
+        "vitamin-b2": 0.296,
+        "vitamin-b3": 1.57,
+        "vitamin-b5": 0.397,
+        "vitamin-b6": 0.185,
+        "vitamin-b9": 150,
+        "vitamin-b12": 0,
+        "vitamin-c": 85,
+        "vitamin-d": 0,
+        "calcium": 208,
+        "magnesium": 55,
+        "potassium": 738,
+        "sodium": 61,
+        "phosphorus": 66,
+        "iron": 6.59,
+        "zinc": 0.91,
+        "copper": 146,
+        "manganese": 1.26
+      }
+    },
+    {
+      "id": "usda-11352",
+      "ndb": "11352",
+      "fdcId": 170026,
+      "name": "Картофель с кожурой, сырой",
+      "aliases": "картошка картофеля",
+      "description": "Potatoes, flesh and skin, raw",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0.081,
+        "vitamin-b2": 0.032,
+        "vitamin-b3": 1.06,
+        "vitamin-b5": 0.295,
+        "vitamin-b6": 0.298,
+        "vitamin-b9": 15,
+        "vitamin-b12": 0,
+        "vitamin-c": 19.7,
+        "vitamin-d": 0,
+        "vitamin-e": 0.01,
+        "vitamin-k": 2,
+        "calcium": 12,
+        "magnesium": 23,
+        "potassium": 425,
+        "sodium": 6,
+        "phosphorus": 57,
+        "iron": 0.81,
+        "zinc": 0.3,
+        "copper": 110,
+        "manganese": 0.153,
+        "selenium": 0.4
+      }
+    },
+    {
+      "id": "usda-11367",
+      "ndb": "11367",
+      "fdcId": 170440,
+      "name": "Картофель без кожуры, варёный без соли",
+      "aliases": "картошка картофеля",
+      "description": "Potatoes, boiled, cooked without skin, flesh, without salt",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0.098,
+        "vitamin-b2": 0.019,
+        "vitamin-b3": 1.31,
+        "vitamin-b5": 0.509,
+        "vitamin-b6": 0.269,
+        "vitamin-b9": 9,
+        "vitamin-b12": 0,
+        "vitamin-c": 7.4,
+        "vitamin-d": 0,
+        "vitamin-e": 0.01,
+        "vitamin-k": 2.2,
+        "calcium": 8,
+        "magnesium": 20,
+        "potassium": 328,
+        "sodium": 5,
+        "phosphorus": 40,
+        "iron": 0.31,
+        "zinc": 0.27,
+        "copper": 167,
+        "manganese": 0.14,
+        "selenium": 0.3
+      }
+    },
+    {
+      "id": "usda-11422",
+      "ndb": "11422",
+      "fdcId": 168448,
+      "name": "Тыква, сырая",
+      "aliases": "тыквы",
+      "description": "Pumpkin, raw",
+      "amounts": {
+        "vitamin-a": 426,
+        "vitamin-b1": 0.05,
+        "vitamin-b2": 0.11,
+        "vitamin-b3": 0.6,
+        "vitamin-b5": 0.298,
+        "vitamin-b6": 0.061,
+        "vitamin-b9": 16,
+        "vitamin-b12": 0,
+        "vitamin-c": 9,
+        "vitamin-d": 0,
+        "vitamin-e": 1.06,
+        "vitamin-k": 1.1,
+        "calcium": 21,
+        "magnesium": 12,
+        "potassium": 340,
+        "sodium": 1,
+        "phosphorus": 44,
+        "iron": 0.8,
+        "zinc": 0.32,
+        "copper": 127,
+        "manganese": 0.125,
+        "selenium": 0.3
+      }
+    },
+    {
+      "id": "usda-11429",
+      "ndb": "11429",
+      "fdcId": 169276,
+      "name": "Редис, сырой",
+      "aliases": "редиска",
+      "description": "Radishes, raw",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0.012,
+        "vitamin-b2": 0.039,
+        "vitamin-b3": 0.254,
+        "vitamin-b5": 0.165,
+        "vitamin-b6": 0.071,
+        "vitamin-b9": 25,
+        "vitamin-b12": 0,
+        "vitamin-c": 14.8,
+        "vitamin-d": 0,
+        "vitamin-e": 0,
+        "vitamin-k": 1.3,
+        "calcium": 25,
+        "magnesium": 10,
+        "potassium": 233,
+        "sodium": 39,
+        "phosphorus": 20,
+        "iron": 0.34,
+        "zinc": 0.28,
+        "copper": 50,
+        "manganese": 0.069,
+        "selenium": 0.6,
+        "fluoride": 0.006
+      }
+    },
+    {
+      "id": "usda-11457",
+      "ndb": "11457",
+      "fdcId": 168462,
+      "name": "Шпинат, сырой",
+      "aliases": "шпината",
+      "description": "Spinach, raw",
+      "amounts": {
+        "vitamin-a": 469,
+        "vitamin-b1": 0.078,
+        "vitamin-b2": 0.189,
+        "vitamin-b3": 0.724,
+        "vitamin-b5": 0.065,
+        "vitamin-b6": 0.195,
+        "vitamin-b9": 194,
+        "vitamin-b12": 0,
+        "vitamin-c": 28.1,
+        "vitamin-d": 0,
+        "vitamin-e": 2.03,
+        "vitamin-k": 483,
+        "calcium": 99,
+        "magnesium": 79,
+        "potassium": 558,
+        "sodium": 79,
+        "phosphorus": 49,
+        "iron": 2.71,
+        "zinc": 0.53,
+        "copper": 130,
+        "manganese": 0.897,
+        "selenium": 1
+      }
+    },
+    {
+      "id": "usda-11477",
+      "ndb": "11477",
+      "fdcId": 169291,
+      "name": "Кабачок цукини с кожурой, сырой",
+      "aliases": "кабачки",
+      "description": "Squash, summer, zucchini, includes skin, raw",
+      "amounts": {
+        "vitamin-a": 10,
+        "vitamin-b1": 0.045,
+        "vitamin-b2": 0.094,
+        "vitamin-b3": 0.451,
+        "vitamin-b5": 0.204,
+        "vitamin-b6": 0.163,
+        "vitamin-b9": 24,
+        "vitamin-b12": 0,
+        "vitamin-c": 17.9,
+        "vitamin-d": 0,
+        "vitamin-e": 0.12,
+        "vitamin-k": 4.3,
+        "calcium": 16,
+        "magnesium": 18,
+        "potassium": 261,
+        "sodium": 8,
+        "phosphorus": 38,
+        "iron": 0.37,
+        "zinc": 0.32,
+        "copper": 53,
+        "manganese": 0.177,
+        "selenium": 0.2
+      }
+    },
+    {
+      "id": "usda-11507",
+      "ndb": "11507",
+      "fdcId": 168482,
+      "name": "Батат, сырой",
+      "aliases": "сладкий картофель",
+      "description": "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)",
+      "amounts": {
+        "vitamin-a": 709,
+        "vitamin-b1": 0.078,
+        "vitamin-b2": 0.061,
+        "vitamin-b3": 0.557,
+        "vitamin-b5": 0.8,
+        "vitamin-b6": 0.209,
+        "vitamin-b9": 11,
+        "vitamin-b12": 0,
+        "vitamin-c": 2.4,
+        "vitamin-d": 0,
+        "vitamin-e": 0.26,
+        "vitamin-k": 1.8,
+        "calcium": 30,
+        "magnesium": 25,
+        "potassium": 337,
+        "sodium": 55,
+        "phosphorus": 47,
+        "iron": 0.61,
+        "zinc": 0.3,
+        "copper": 151,
+        "manganese": 0.258,
+        "selenium": 0.6
+      }
+    },
+    {
+      "id": "usda-11529",
+      "ndb": "11529",
+      "fdcId": 170457,
+      "name": "Помидор красный, сырой",
+      "aliases": "томат помидоры томаты",
+      "description": "Tomatoes, red, ripe, raw, year round average",
+      "amounts": {
+        "vitamin-a": 42,
+        "vitamin-b1": 0.037,
+        "vitamin-b2": 0.019,
+        "vitamin-b3": 0.594,
+        "vitamin-b5": 0.089,
+        "vitamin-b6": 0.08,
+        "vitamin-b9": 15,
+        "vitamin-b12": 0,
+        "vitamin-c": 13.7,
+        "vitamin-d": 0,
+        "vitamin-e": 0.54,
+        "vitamin-k": 7.9,
+        "calcium": 10,
+        "magnesium": 11,
+        "potassium": 237,
+        "sodium": 5,
+        "phosphorus": 24,
+        "iron": 0.27,
+        "zinc": 0.17,
+        "copper": 59,
+        "manganese": 0.114,
+        "selenium": 0,
+        "fluoride": 0.0023
+      }
+    },
+    {
+      "id": "usda-11821",
+      "ndb": "11821",
+      "fdcId": 170108,
+      "name": "Перец сладкий красный, сырой",
+      "aliases": "болгарский",
+      "description": "Peppers, sweet, red, raw",
+      "amounts": {
+        "vitamin-a": 157,
+        "vitamin-b1": 0.054,
+        "vitamin-b2": 0.085,
+        "vitamin-b3": 0.979,
+        "vitamin-b5": 0.317,
+        "vitamin-b6": 0.291,
+        "vitamin-b9": 46,
+        "vitamin-b12": 0,
+        "vitamin-c": 128,
+        "vitamin-d": 0,
+        "vitamin-e": 1.58,
+        "vitamin-k": 4.9,
+        "calcium": 7,
+        "magnesium": 12,
+        "potassium": 211,
+        "sodium": 4,
+        "phosphorus": 26,
+        "iron": 0.43,
+        "zinc": 0.25,
+        "copper": 17,
+        "manganese": 0.112,
+        "selenium": 0.1
+      }
+    },
+    {
+      "id": "usda-11951",
+      "ndb": "11951",
+      "fdcId": 169383,
+      "name": "Перец сладкий жёлтый, сырой",
+      "aliases": "болгарский",
+      "description": "Peppers, sweet, yellow, raw",
+      "amounts": {
+        "vitamin-a": 10,
+        "vitamin-b1": 0.028,
+        "vitamin-b2": 0.025,
+        "vitamin-b3": 0.89,
+        "vitamin-b5": 0.168,
+        "vitamin-b6": 0.168,
+        "vitamin-b9": 26,
+        "vitamin-b12": 0,
+        "vitamin-c": 184,
+        "vitamin-d": 0,
+        "calcium": 11,
+        "magnesium": 12,
+        "potassium": 212,
+        "sodium": 2,
+        "phosphorus": 24,
+        "iron": 0.46,
+        "zinc": 0.17,
+        "copper": 107,
+        "manganese": 0.117,
+        "selenium": 0.3
+      }
+    },
+    {
+      "id": "usda-1211",
+      "ndb": "1211",
+      "fdcId": 172217,
+      "name": "Молоко 3,25%, без добавленных витаминов A и D",
+      "aliases": "молока коровье",
+      "description": "Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D",
+      "amounts": {
+        "vitamin-a": 46,
+        "vitamin-b1": 0.046,
+        "vitamin-b2": 0.169,
+        "vitamin-b3": 0.089,
+        "vitamin-b5": 0.373,
+        "vitamin-b6": 0.036,
+        "vitamin-b9": 5,
+        "vitamin-b12": 0.45,
+        "vitamin-c": 0,
+        "vitamin-d": 0.1,
+        "vitamin-e": 0.07,
+        "vitamin-k": 0.3,
+        "calcium": 113,
+        "magnesium": 10,
+        "potassium": 132,
+        "sodium": 43,
+        "phosphorus": 84,
+        "iron": 0.03,
+        "zinc": 0.37,
+        "copper": 25,
+        "manganese": 0.004,
+        "selenium": 3.7
+      }
+    },
+    {
+      "id": "usda-1174",
+      "ndb": "1174",
+      "fdcId": 172205,
+      "name": "Молоко 2%, без добавленных витаминов A и D",
+      "aliases": "молока коровье",
+      "description": "Milk, reduced fat, fluid, 2% milkfat, without added vitamin A and vitamin D",
+      "amounts": {
+        "vitamin-a": 28,
+        "vitamin-b1": 0.039,
+        "vitamin-b2": 0.185,
+        "vitamin-b3": 0.092,
+        "vitamin-b5": 0.356,
+        "vitamin-b6": 0.038,
+        "vitamin-b9": 5,
+        "vitamin-b12": 0.53,
+        "vitamin-c": 0.2,
+        "vitamin-d": 0,
+        "vitamin-e": 0.03,
+        "vitamin-k": 0.2,
+        "calcium": 120,
+        "magnesium": 11,
+        "potassium": 140,
+        "sodium": 47,
+        "phosphorus": 92,
+        "iron": 0.02,
+        "zinc": 0.48,
+        "copper": 6,
+        "manganese": 0.014,
+        "selenium": 2.5,
+        "fluoride": 0.0034
+      }
+    },
+    {
+      "id": "usda-1151",
+      "ndb": "1151",
+      "fdcId": 173432,
+      "name": "Молоко обезжиренное, без добавленных витаминов A и D",
+      "aliases": "молока",
+      "description": "Milk, nonfat, fluid, without added vitamin A and vitamin D (fat free or skim)",
+      "amounts": {
+        "vitamin-a": 2,
+        "vitamin-b1": 0.045,
+        "vitamin-b2": 0.182,
+        "vitamin-b3": 0.094,
+        "vitamin-b5": 0.357,
+        "vitamin-b6": 0.037,
+        "vitamin-b9": 5,
+        "vitamin-b12": 0.5,
+        "vitamin-c": 0,
+        "vitamin-d": 0,
+        "vitamin-e": 0.01,
+        "vitamin-k": 0,
+        "calcium": 122,
+        "magnesium": 11,
+        "potassium": 156,
+        "sodium": 42,
+        "phosphorus": 101,
+        "iron": 0.03,
+        "zinc": 0.42,
+        "copper": 13,
+        "manganese": 0.003,
+        "selenium": 3.1,
+        "fluoride": 0.0031
+      }
+    },
+    {
+      "id": "usda-1116",
+      "ndb": "1116",
+      "fdcId": 171284,
+      "name": "Йогурт натуральный из цельного молока",
+      "aliases": "йогурта",
+      "description": "Yogurt, plain, whole milk",
+      "amounts": {
+        "vitamin-a": 27,
+        "vitamin-b1": 0.029,
+        "vitamin-b2": 0.142,
+        "vitamin-b3": 0.075,
+        "vitamin-b5": 0.389,
+        "vitamin-b6": 0.032,
+        "vitamin-b9": 7,
+        "vitamin-b12": 0.37,
+        "vitamin-c": 0.5,
+        "vitamin-d": 0.1,
+        "vitamin-e": 0.06,
+        "vitamin-k": 0.2,
+        "calcium": 121,
+        "magnesium": 12,
+        "potassium": 155,
+        "sodium": 46,
+        "phosphorus": 95,
+        "iron": 0.05,
+        "zinc": 0.59,
+        "copper": 9,
+        "manganese": 0.004,
+        "selenium": 2.2,
+        "fluoride": 0.012
+      }
+    },
+    {
+      "id": "usda-1117",
+      "ndb": "1117",
+      "fdcId": 170886,
+      "name": "Йогурт натуральный пониженной жирности",
+      "aliases": "йогурта",
+      "description": "Yogurt, plain, low fat",
+      "amounts": {
+        "vitamin-a": 14,
+        "vitamin-b1": 0.044,
+        "vitamin-b2": 0.214,
+        "vitamin-b3": 0.114,
+        "vitamin-b5": 0.591,
+        "vitamin-b6": 0.049,
+        "vitamin-b9": 11,
+        "vitamin-b12": 0.56,
+        "vitamin-c": 0.8,
+        "vitamin-d": 0,
+        "vitamin-e": 0.03,
+        "vitamin-k": 0.2,
+        "calcium": 183,
+        "magnesium": 17,
+        "potassium": 234,
+        "sodium": 70,
+        "phosphorus": 144,
+        "iron": 0.08,
+        "zinc": 0.89,
+        "copper": 13,
+        "manganese": 0.004,
+        "selenium": 3.3,
+        "fluoride": 0.012
+      }
+    },
+    {
+      "id": "usda-1012",
+      "ndb": "1012",
+      "fdcId": 172179,
+      "name": "Зернёный творог со сливками (cottage cheese)",
+      "aliases": "творога",
+      "description": "Cheese, cottage, creamed, large or small curd",
+      "amounts": {
+        "vitamin-a": 37,
+        "vitamin-b1": 0.027,
+        "vitamin-b2": 0.163,
+        "vitamin-b3": 0.099,
+        "vitamin-b5": 0.557,
+        "vitamin-b6": 0.046,
+        "vitamin-b9": 12,
+        "vitamin-b12": 0.43,
+        "vitamin-c": 0,
+        "vitamin-d": 0.1,
+        "vitamin-e": 0.08,
+        "vitamin-k": 0,
+        "calcium": 83,
+        "magnesium": 8,
+        "potassium": 104,
+        "sodium": 315,
+        "phosphorus": 159,
+        "iron": 0.07,
+        "zinc": 0.4,
+        "copper": 29,
+        "manganese": 0.002,
+        "selenium": 9.7,
+        "fluoride": 0.0316
+      }
+    },
+    {
+      "id": "usda-1015",
+      "ndb": "1015",
+      "fdcId": 172182,
+      "name": "Зернёный творог 2% (cottage cheese)",
+      "aliases": "творога",
+      "description": "Cheese, cottage, lowfat, 2% milkfat",
+      "amounts": {
+        "vitamin-a": 68,
+        "vitamin-b1": 0.02,
+        "vitamin-b2": 0.251,
+        "vitamin-b3": 0.103,
+        "vitamin-b5": 0.524,
+        "vitamin-b6": 0.057,
+        "vitamin-b9": 8,
+        "vitamin-b12": 0.47,
+        "vitamin-c": 0,
+        "vitamin-d": 0,
+        "vitamin-e": 0.08,
+        "vitamin-k": 0,
+        "calcium": 111,
+        "magnesium": 9,
+        "potassium": 125,
+        "sodium": 308,
+        "phosphorus": 150,
+        "iron": 0.13,
+        "zinc": 0.51,
+        "copper": 33,
+        "manganese": 0.015,
+        "selenium": 11.9
+      }
+    },
+    {
+      "id": "usda-1009",
+      "ndb": "1009",
+      "fdcId": 173414,
+      "name": "Сыр чеддер",
+      "aliases": "сыра",
+      "description": "Cheese, cheddar (Includes foods for USDA's Food Distribution Program)",
+      "amounts": {
+        "vitamin-a": 337,
+        "vitamin-b1": 0.029,
+        "vitamin-b2": 0.428,
+        "vitamin-b3": 0.059,
+        "vitamin-b5": 0.41,
+        "vitamin-b6": 0.066,
+        "vitamin-b9": 27,
+        "vitamin-b12": 1.1,
+        "vitamin-c": 0,
+        "vitamin-d": 0.6,
+        "vitamin-e": 0.71,
+        "vitamin-k": 2.4,
+        "calcium": 710,
+        "magnesium": 27,
+        "potassium": 76,
+        "sodium": 653,
+        "phosphorus": 455,
+        "iron": 0.14,
+        "zinc": 3.64,
+        "copper": 30,
+        "manganese": 0.027,
+        "selenium": 28.5
+      }
+    },
+    {
+      "id": "usda-1019",
+      "ndb": "1019",
+      "fdcId": 173420,
+      "name": "Сыр фета",
+      "aliases": "сыра",
+      "description": "Cheese, feta",
+      "amounts": {
+        "vitamin-a": 125,
+        "vitamin-b1": 0.154,
+        "vitamin-b2": 0.844,
+        "vitamin-b3": 0.991,
+        "vitamin-b5": 0.967,
+        "vitamin-b6": 0.424,
+        "vitamin-b9": 32,
+        "vitamin-b12": 1.69,
+        "vitamin-c": 0,
+        "vitamin-d": 0.4,
+        "vitamin-e": 0.18,
+        "vitamin-k": 1.8,
+        "calcium": 493,
+        "magnesium": 19,
+        "potassium": 62,
+        "sodium": 1140,
+        "phosphorus": 337,
+        "iron": 0.65,
+        "zinc": 2.88,
+        "copper": 32,
+        "manganese": 0.028,
+        "selenium": 15
+      }
+    },
+    {
+      "id": "usda-1026",
+      "ndb": "1026",
+      "fdcId": 170845,
+      "name": "Сыр моцарелла из цельного молока",
+      "aliases": "сыра",
+      "description": "Cheese, mozzarella, whole milk",
+      "amounts": {
+        "vitamin-a": 179,
+        "vitamin-b1": 0.03,
+        "vitamin-b2": 0.283,
+        "vitamin-b3": 0.104,
+        "vitamin-b5": 0.141,
+        "vitamin-b6": 0.037,
+        "vitamin-b9": 7,
+        "vitamin-b12": 2.28,
+        "vitamin-c": 0,
+        "vitamin-d": 0.4,
+        "vitamin-e": 0.19,
+        "vitamin-k": 2.3,
+        "calcium": 505,
+        "magnesium": 20,
+        "potassium": 76,
+        "sodium": 486,
+        "phosphorus": 354,
+        "iron": 0.44,
+        "zinc": 2.92,
+        "copper": 11,
+        "manganese": 0.03,
+        "selenium": 17
+      }
+    },
+    {
+      "id": "usda-1033",
+      "ndb": "1033",
+      "fdcId": 170848,
+      "name": "Сыр пармезан твёрдый",
+      "aliases": "сыра",
+      "description": "Cheese, parmesan, hard",
+      "amounts": {
+        "vitamin-a": 207,
+        "vitamin-b1": 0.039,
+        "vitamin-b2": 0.332,
+        "vitamin-b3": 0.271,
+        "vitamin-b5": 0.453,
+        "vitamin-b6": 0.091,
+        "vitamin-b9": 7,
+        "vitamin-b12": 1.2,
+        "vitamin-c": 0,
+        "vitamin-d": 0.5,
+        "vitamin-e": 0.22,
+        "vitamin-k": 1.7,
+        "calcium": 1180,
+        "magnesium": 44,
+        "potassium": 92,
+        "sodium": 1180,
+        "phosphorus": 694,
+        "iron": 0.82,
+        "zinc": 2.75,
+        "copper": 32,
+        "manganese": 0.02,
+        "selenium": 22.5
+      }
+    },
+    {
+      "id": "usda-1056",
+      "ndb": "1056",
+      "fdcId": 171257,
+      "name": "Сметана (sour cream)",
+      "aliases": "сметаны",
+      "description": "Cream, sour, cultured",
+      "amounts": {
+        "vitamin-a": 124,
+        "vitamin-b1": 0.02,
+        "vitamin-b2": 0.168,
+        "vitamin-b3": 0.093,
+        "vitamin-b5": 0.472,
+        "vitamin-b6": 0.041,
+        "vitamin-b9": 6,
+        "vitamin-b12": 0.21,
+        "vitamin-c": 0.9,
+        "vitamin-d": 0,
+        "vitamin-e": 0.38,
+        "vitamin-k": 1.5,
+        "calcium": 101,
+        "magnesium": 10,
+        "potassium": 125,
+        "sodium": 31,
+        "phosphorus": 76,
+        "iron": 0.07,
+        "zinc": 0.33,
+        "copper": 18,
+        "manganese": 0.015,
+        "selenium": 3.7
+      }
+    },
+    {
+      "id": "usda-1145",
+      "ndb": "1145",
+      "fdcId": 173430,
+      "name": "Масло сливочное несолёное",
+      "aliases": "масла",
+      "description": "Butter, without salt",
+      "amounts": {
+        "vitamin-a": 684,
+        "vitamin-b1": 0.005,
+        "vitamin-b2": 0.034,
+        "vitamin-b3": 0.042,
+        "vitamin-b5": 0.11,
+        "vitamin-b6": 0.003,
+        "vitamin-b9": 3,
+        "vitamin-b12": 0.17,
+        "vitamin-c": 0,
+        "vitamin-d": 0,
+        "vitamin-e": 2.32,
+        "vitamin-k": 7,
+        "calcium": 24,
+        "magnesium": 2,
+        "potassium": 24,
+        "sodium": 11,
+        "phosphorus": 24,
+        "iron": 0.02,
+        "zinc": 0.09,
+        "copper": 16,
+        "manganese": 0.004,
+        "selenium": 1,
+        "fluoride": 0.0028
+      }
+    },
+    {
+      "id": "usda-1001",
+      "ndb": "1001",
+      "fdcId": 173410,
+      "name": "Масло сливочное солёное",
+      "aliases": "масла",
+      "description": "Butter, salted",
+      "amounts": {
+        "vitamin-a": 684,
+        "vitamin-b1": 0.005,
+        "vitamin-b2": 0.034,
+        "vitamin-b3": 0.042,
+        "vitamin-b5": 0.11,
+        "vitamin-b6": 0.003,
+        "vitamin-b9": 3,
+        "vitamin-b12": 0.17,
+        "vitamin-c": 0,
+        "vitamin-d": 0,
+        "vitamin-e": 2.32,
+        "vitamin-k": 7,
+        "calcium": 24,
+        "magnesium": 2,
+        "potassium": 24,
+        "sodium": 643,
+        "phosphorus": 24,
+        "iron": 0.02,
+        "zinc": 0.09,
+        "copper": 0,
+        "manganese": 0,
+        "selenium": 1,
+        "fluoride": 0.0028
+      }
+    },
+    {
+      "id": "usda-1123",
+      "ndb": "1123",
+      "fdcId": 171287,
+      "name": "Яйцо куриное целое, сырое",
+      "aliases": "яйца яиц без скорлупы",
+      "description": "Egg, whole, raw, fresh",
+      "amounts": {
+        "vitamin-a": 160,
+        "vitamin-b1": 0.04,
+        "vitamin-b2": 0.457,
+        "vitamin-b3": 0.075,
+        "vitamin-b5": 1.53,
+        "vitamin-b6": 0.17,
+        "vitamin-b9": 47,
+        "vitamin-b12": 0.89,
+        "vitamin-c": 0,
+        "vitamin-d": 2,
+        "vitamin-e": 1.05,
+        "vitamin-k": 0.3,
+        "calcium": 56,
+        "magnesium": 12,
+        "potassium": 138,
+        "sodium": 142,
+        "phosphorus": 198,
+        "iron": 1.75,
+        "zinc": 1.29,
+        "copper": 72,
+        "manganese": 0.028,
+        "selenium": 30.7,
+        "fluoride": 0.0011
+      }
+    },
+    {
+      "id": "usda-1129",
+      "ndb": "1129",
+      "fdcId": 173424,
+      "name": "Яйцо куриное целое, вкрутую",
+      "aliases": "яйца яиц варёное без скорлупы",
+      "description": "Egg, whole, cooked, hard-boiled",
+      "amounts": {
+        "vitamin-a": 149,
+        "vitamin-b1": 0.066,
+        "vitamin-b2": 0.513,
+        "vitamin-b3": 0.064,
+        "vitamin-b5": 1.4,
+        "vitamin-b6": 0.121,
+        "vitamin-b9": 44,
+        "vitamin-b12": 1.11,
+        "vitamin-c": 0,
+        "vitamin-d": 2.2,
+        "vitamin-e": 1.03,
+        "vitamin-k": 0.3,
+        "calcium": 50,
+        "magnesium": 10,
+        "potassium": 126,
+        "sodium": 124,
+        "phosphorus": 172,
+        "iron": 1.19,
+        "zinc": 1.05,
+        "copper": 13,
+        "manganese": 0.026,
+        "selenium": 30.8,
+        "fluoride": 0.0048
+      }
+    },
+    {
+      "id": "usda-5064",
+      "ndb": "5064",
+      "fdcId": 171477,
+      "name": "Куриная грудка без кожи, запечённая",
+      "aliases": "курица курицы мясо",
+      "description": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+      "amounts": {
+        "vitamin-a": 6,
+        "vitamin-b1": 0.07,
+        "vitamin-b2": 0.114,
+        "vitamin-b3": 13.7,
+        "vitamin-b5": 0.965,
+        "vitamin-b6": 0.6,
+        "vitamin-b9": 4,
+        "vitamin-b12": 0.34,
+        "vitamin-c": 0,
+        "vitamin-d": 0.1,
+        "vitamin-e": 0.27,
+        "vitamin-k": 0.3,
+        "calcium": 15,
+        "magnesium": 29,
+        "potassium": 256,
+        "sodium": 74,
+        "phosphorus": 228,
+        "iron": 1.04,
+        "zinc": 1,
+        "copper": 49,
+        "manganese": 0.017,
+        "selenium": 27.6
+      }
+    },
+    {
+      "id": "usda-5065",
+      "ndb": "5065",
+      "fdcId": 171478,
+      "name": "Куриная грудка без кожи, тушёная",
+      "aliases": "курица курицы мясо",
+      "description": "Chicken, broilers or fryers, breast, meat only, cooked, stewed",
+      "amounts": {
+        "vitamin-a": 6,
+        "vitamin-b1": 0.042,
+        "vitamin-b2": 0.119,
+        "vitamin-b3": 8.47,
+        "vitamin-b5": 0.573,
+        "vitamin-b6": 0.33,
+        "vitamin-b9": 3,
+        "vitamin-b12": 0.23,
+        "vitamin-c": 0,
+        "vitamin-d": 0.1,
+        "vitamin-e": 0.27,
+        "vitamin-k": 0.2,
+        "calcium": 13,
+        "magnesium": 24,
+        "potassium": 187,
+        "sodium": 63,
+        "phosphorus": 165,
+        "iron": 0.88,
+        "zinc": 0.97,
+        "copper": 43,
+        "manganese": 0.018,
+        "selenium": 22.3
+      }
+    },
+    {
+      "id": "usda-10061",
+      "ndb": "10061",
+      "fdcId": 168250,
+      "name": "Свиная вырезка без видимого жира, запечённая",
+      "aliases": "свинина мясо",
+      "description": "Pork, fresh, loin, tenderloin, separable lean only, cooked, roasted",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0.95,
+        "vitamin-b2": 0.387,
+        "vitamin-b3": 7.43,
+        "vitamin-b5": 1.01,
+        "vitamin-b6": 0.739,
+        "vitamin-b9": 0,
+        "vitamin-b12": 0.57,
+        "vitamin-c": 0,
+        "vitamin-d": 0.2,
+        "vitamin-e": 0.08,
+        "vitamin-k": 0,
+        "calcium": 6,
+        "magnesium": 29,
+        "potassium": 421,
+        "sodium": 57,
+        "phosphorus": 267,
+        "iron": 1.15,
+        "zinc": 2.42,
+        "copper": 111,
+        "manganese": 0.013,
+        "selenium": 38.2
+      }
+    },
+    {
+      "id": "usda-13325",
+      "ndb": "13325",
+      "fdcId": 169451,
+      "name": "Печень говяжья, сырая",
+      "aliases": "печени говядина",
+      "description": "Beef, variety meats and by-products, liver, raw",
+      "amounts": {
+        "vitamin-a": 4970,
+        "vitamin-b1": 0.189,
+        "vitamin-b2": 2.76,
+        "vitamin-b3": 13.2,
+        "vitamin-b5": 7.17,
+        "vitamin-b6": 1.08,
+        "vitamin-b9": 290,
+        "vitamin-b12": 59.3,
+        "vitamin-c": 1.3,
+        "vitamin-d": 1.2,
+        "vitamin-e": 0.38,
+        "vitamin-k": 3.1,
+        "calcium": 5,
+        "magnesium": 18,
+        "potassium": 313,
+        "sodium": 69,
+        "phosphorus": 387,
+        "iron": 4.9,
+        "zinc": 4,
+        "copper": 9760,
+        "manganese": 0.31,
+        "selenium": 39.7
+      }
+    },
+    {
+      "id": "usda-13326",
+      "ndb": "13326",
+      "fdcId": 168626,
+      "name": "Печень говяжья, тушёная",
+      "aliases": "печени говядина",
+      "description": "Beef, variety meats and by-products, liver, cooked, braised",
+      "amounts": {
+        "vitamin-a": 9440,
+        "vitamin-b1": 0.194,
+        "vitamin-b2": 3.42,
+        "vitamin-b3": 17.5,
+        "vitamin-b5": 7.11,
+        "vitamin-b6": 1.02,
+        "vitamin-b9": 253,
+        "vitamin-b12": 70.6,
+        "vitamin-c": 1.9,
+        "vitamin-d": 1.2,
+        "vitamin-e": 0.51,
+        "vitamin-k": 3.3,
+        "calcium": 6,
+        "magnesium": 21,
+        "potassium": 352,
+        "sodium": 79,
+        "phosphorus": 497,
+        "iron": 6.54,
+        "zinc": 5.3,
+        "copper": 14300,
+        "manganese": 0.356,
+        "selenium": 36.1
+      }
+    },
+    {
+      "id": "usda-15015",
+      "ndb": "15015",
+      "fdcId": 171955,
+      "name": "Треска атлантическая, сырая",
+      "aliases": "рыба",
+      "description": "Fish, cod, Atlantic, raw",
+      "amounts": {
+        "vitamin-a": 12,
+        "vitamin-b1": 0.076,
+        "vitamin-b2": 0.065,
+        "vitamin-b3": 2.06,
+        "vitamin-b5": 0.153,
+        "vitamin-b6": 0.245,
+        "vitamin-b9": 7,
+        "vitamin-b12": 0.91,
+        "vitamin-c": 1,
+        "vitamin-d": 0.9,
+        "vitamin-e": 0.64,
+        "vitamin-k": 0.1,
+        "calcium": 16,
+        "magnesium": 32,
+        "potassium": 413,
+        "sodium": 54,
+        "phosphorus": 203,
+        "iron": 0.38,
+        "zinc": 0.45,
+        "copper": 28,
+        "manganese": 0.015,
+        "selenium": 33.1
+      }
+    },
+    {
+      "id": "usda-15016",
+      "ndb": "15016",
+      "fdcId": 171956,
+      "name": "Треска атлантическая, приготовленная сухим жаром",
+      "aliases": "рыба запечённая",
+      "description": "Fish, cod, Atlantic, cooked, dry heat",
+      "amounts": {
+        "vitamin-a": 14,
+        "vitamin-b1": 0.088,
+        "vitamin-b2": 0.079,
+        "vitamin-b3": 2.51,
+        "vitamin-b5": 0.18,
+        "vitamin-b6": 0.283,
+        "vitamin-b9": 8,
+        "vitamin-b12": 1.05,
+        "vitamin-c": 1,
+        "vitamin-d": 1.2,
+        "vitamin-e": 0.81,
+        "vitamin-k": 0.1,
+        "calcium": 14,
+        "magnesium": 42,
+        "potassium": 244,
+        "sodium": 78,
+        "phosphorus": 138,
+        "iron": 0.49,
+        "zinc": 0.58,
+        "copper": 36,
+        "manganese": 0.02,
+        "selenium": 37.6
+      }
+    },
+    {
+      "id": "usda-15039",
+      "ndb": "15039",
+      "fdcId": 175116,
+      "name": "Сельдь атлантическая, сырая",
+      "aliases": "селёдка рыба",
+      "description": "Fish, herring, Atlantic, raw",
+      "amounts": {
+        "vitamin-a": 28,
+        "vitamin-b1": 0.092,
+        "vitamin-b2": 0.233,
+        "vitamin-b3": 3.22,
+        "vitamin-b5": 0.645,
+        "vitamin-b6": 0.302,
+        "vitamin-b9": 10,
+        "vitamin-b12": 13.7,
+        "vitamin-c": 0.7,
+        "vitamin-d": 4.2,
+        "vitamin-e": 1.07,
+        "vitamin-k": 0.1,
+        "calcium": 57,
+        "magnesium": 32,
+        "potassium": 327,
+        "sodium": 90,
+        "phosphorus": 236,
+        "iron": 1.1,
+        "zinc": 0.99,
+        "copper": 92,
+        "manganese": 0.035,
+        "selenium": 36.5
+      }
+    },
+    {
+      "id": "usda-15041",
+      "ndb": "15041",
+      "fdcId": 175118,
+      "name": "Сельдь атлантическая, маринованная",
+      "aliases": "селёдка рыба",
+      "description": "Fish, herring, Atlantic, pickled",
+      "amounts": {
+        "vitamin-a": 258,
+        "vitamin-b1": 0.036,
+        "vitamin-b2": 0.139,
+        "vitamin-b3": 3.3,
+        "vitamin-b5": 0.081,
+        "vitamin-b6": 0.17,
+        "vitamin-b9": 2,
+        "vitamin-b12": 4.27,
+        "vitamin-c": 0,
+        "vitamin-d": 2.8,
+        "vitamin-e": 1.71,
+        "vitamin-k": 0.2,
+        "calcium": 77,
+        "magnesium": 8,
+        "potassium": 69,
+        "sodium": 870,
+        "phosphorus": 89,
+        "iron": 1.22,
+        "zinc": 0.53,
+        "copper": 105,
+        "manganese": 0.04,
+        "selenium": 58.5
+      }
+    },
+    {
+      "id": "usda-15046",
+      "ndb": "15046",
+      "fdcId": 175119,
+      "name": "Скумбрия атлантическая, сырая",
+      "aliases": "рыба",
+      "description": "Fish, mackerel, Atlantic, raw",
+      "amounts": {
+        "vitamin-a": 50,
+        "vitamin-b1": 0.176,
+        "vitamin-b2": 0.312,
+        "vitamin-b3": 9.08,
+        "vitamin-b5": 0.856,
+        "vitamin-b6": 0.399,
+        "vitamin-b9": 1,
+        "vitamin-b12": 8.71,
+        "vitamin-c": 0.4,
+        "vitamin-d": 16.1,
+        "vitamin-e": 1.52,
+        "vitamin-k": 5,
+        "calcium": 12,
+        "magnesium": 76,
+        "potassium": 314,
+        "sodium": 90,
+        "phosphorus": 217,
+        "iron": 1.63,
+        "zinc": 0.63,
+        "copper": 73,
+        "manganese": 0.015,
+        "selenium": 44.1
+      }
+    },
+    {
+      "id": "usda-15047",
+      "ndb": "15047",
+      "fdcId": 175120,
+      "name": "Скумбрия атлантическая, приготовленная сухим жаром",
+      "aliases": "рыба запечённая",
+      "description": "Fish, mackerel, Atlantic, cooked, dry heat",
+      "amounts": {
+        "vitamin-a": 54,
+        "vitamin-b1": 0.159,
+        "vitamin-b2": 0.412,
+        "vitamin-b3": 6.85,
+        "vitamin-b5": 0.99,
+        "vitamin-b6": 0.46,
+        "vitamin-b9": 2,
+        "vitamin-b12": 19,
+        "vitamin-c": 0.4,
+        "calcium": 15,
+        "magnesium": 97,
+        "potassium": 401,
+        "sodium": 83,
+        "phosphorus": 278,
+        "iron": 1.57,
+        "zinc": 0.94,
+        "copper": 94,
+        "manganese": 0.02,
+        "selenium": 51.6
+      }
+    },
+    {
+      "id": "usda-15236",
+      "ndb": "15236",
+      "fdcId": 175167,
+      "name": "Лосось атлантический, фермерский, сырой",
+      "aliases": "сёмга семга рыба",
+      "description": "Fish, salmon, Atlantic, farmed, raw",
+      "amounts": {
+        "vitamin-a": 58,
+        "vitamin-b1": 0.207,
+        "vitamin-b2": 0.155,
+        "vitamin-b3": 8.67,
+        "vitamin-b5": 1.55,
+        "vitamin-b6": 0.636,
+        "vitamin-b9": 26,
+        "vitamin-b12": 3.23,
+        "vitamin-c": 3.9,
+        "vitamin-d": 11,
+        "vitamin-e": 3.55,
+        "vitamin-k": 0.5,
+        "calcium": 9,
+        "magnesium": 27,
+        "potassium": 363,
+        "sodium": 59,
+        "phosphorus": 240,
+        "iron": 0.34,
+        "zinc": 0.36,
+        "copper": 45,
+        "manganese": 0.011,
+        "selenium": 24
+      }
+    },
+    {
+      "id": "usda-15237",
+      "ndb": "15237",
+      "fdcId": 175168,
+      "name": "Лосось атлантический, фермерский, приготовленный сухим жаром",
+      "aliases": "сёмга семга рыба запечённый",
+      "description": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+      "amounts": {
+        "vitamin-a": 69,
+        "vitamin-b1": 0.34,
+        "vitamin-b2": 0.135,
+        "vitamin-b3": 8.04,
+        "vitamin-b5": 1.48,
+        "vitamin-b6": 0.647,
+        "vitamin-b9": 34,
+        "vitamin-b12": 2.8,
+        "vitamin-c": 3.7,
+        "vitamin-d": 13.1,
+        "vitamin-e": 1.14,
+        "vitamin-k": 0.1,
+        "calcium": 15,
+        "magnesium": 30,
+        "potassium": 384,
+        "sodium": 61,
+        "phosphorus": 252,
+        "iron": 0.34,
+        "zinc": 0.43,
+        "copper": 49,
+        "manganese": 0.016,
+        "selenium": 41.4
+      }
+    },
+    {
+      "id": "usda-15088",
+      "ndb": "15088",
+      "fdcId": 175139,
+      "name": "Сардины в масле, без заливки, с костями",
+      "aliases": "консервы рыба",
+      "description": "Fish, sardine, Atlantic, canned in oil, drained solids with bone",
+      "amounts": {
+        "vitamin-a": 32,
+        "vitamin-b1": 0.08,
+        "vitamin-b2": 0.227,
+        "vitamin-b3": 5.24,
+        "vitamin-b5": 0.642,
+        "vitamin-b6": 0.167,
+        "vitamin-b9": 10,
+        "vitamin-b12": 8.94,
+        "vitamin-c": 0,
+        "vitamin-d": 4.8,
+        "vitamin-e": 2.04,
+        "vitamin-k": 2.6,
+        "calcium": 382,
+        "magnesium": 39,
+        "potassium": 397,
+        "sodium": 307,
+        "phosphorus": 490,
+        "iron": 2.92,
+        "zinc": 1.31,
+        "copper": 186,
+        "manganese": 0.108,
+        "selenium": 52.7
+      }
+    },
+    {
+      "id": "usda-15121",
+      "ndb": "15121",
+      "fdcId": 173709,
+      "name": "Тунец светлый в воде, без заливки",
+      "aliases": "консервы рыба",
+      "description": "Fish, tuna, light, canned in water, drained solids (Includes foods for USDA's Food Distribution Program)",
+      "amounts": {
+        "vitamin-a": 17,
+        "vitamin-b1": 0.03,
+        "vitamin-b2": 0.084,
+        "vitamin-b3": 10.1,
+        "vitamin-b5": 0.148,
+        "vitamin-b6": 0.319,
+        "vitamin-b9": 4,
+        "vitamin-b12": 2.55,
+        "vitamin-c": 0,
+        "vitamin-d": 1.2,
+        "vitamin-e": 0.33,
+        "vitamin-k": 0.2,
+        "calcium": 17,
+        "magnesium": 23,
+        "potassium": 179,
+        "sodium": 247,
+        "phosphorus": 139,
+        "iron": 1.63,
+        "zinc": 0.69,
+        "copper": 50,
+        "manganese": 0.019,
+        "selenium": 70.6,
+        "fluoride": 0.0186
+      }
+    },
+    {
+      "id": "usda-15240",
+      "ndb": "15240",
+      "fdcId": 173717,
+      "name": "Форель радужная, фермерская, сырая",
+      "aliases": "рыба",
+      "description": "Fish, trout, rainbow, farmed, raw",
+      "amounts": {
+        "vitamin-a": 84,
+        "vitamin-b1": 0.12,
+        "vitamin-b2": 0.09,
+        "vitamin-b3": 5.57,
+        "vitamin-b5": 1.67,
+        "vitamin-b6": 0.34,
+        "vitamin-b9": 11,
+        "vitamin-b12": 4.3,
+        "vitamin-c": 2.9,
+        "vitamin-d": 15.9,
+        "vitamin-e": 2.34,
+        "vitamin-k": 0.1,
+        "calcium": 25,
+        "magnesium": 25,
+        "potassium": 377,
+        "sodium": 51,
+        "phosphorus": 226,
+        "iron": 0.31,
+        "zinc": 0.45,
+        "copper": 46,
+        "manganese": 0.011,
+        "selenium": 23.6
+      }
+    },
+    {
+      "id": "usda-15241",
+      "ndb": "15241",
+      "fdcId": 173718,
+      "name": "Форель радужная, фермерская, приготовленная сухим жаром",
+      "aliases": "рыба запечённая",
+      "description": "Fish, trout, rainbow, farmed, cooked, dry heat",
+      "amounts": {
+        "vitamin-a": 100,
+        "vitamin-b1": 0.143,
+        "vitamin-b2": 0.107,
+        "vitamin-b3": 6.65,
+        "vitamin-b5": 1.99,
+        "vitamin-b6": 0.386,
+        "vitamin-b9": 12,
+        "vitamin-b12": 4.11,
+        "vitamin-c": 2.9,
+        "vitamin-d": 19,
+        "vitamin-e": 2.79,
+        "vitamin-k": 0.1,
+        "calcium": 30,
+        "magnesium": 30,
+        "potassium": 450,
+        "sodium": 61,
+        "phosphorus": 270,
+        "iron": 0.36,
+        "zinc": 0.54,
+        "copper": 55,
+        "manganese": 0.013,
+        "selenium": 28.1
+      }
+    },
+    {
+      "id": "usda-15271",
+      "ndb": "15271",
+      "fdcId": 175180,
+      "name": "Креветки, приготовленные",
+      "aliases": "морепродукты",
+      "description": "Crustaceans, shrimp, cooked",
+      "amounts": {
+        "calcium": 70,
+        "magnesium": 39,
+        "potassium": 259,
+        "sodium": 111,
+        "phosphorus": 237,
+        "iron": 0.51,
+        "zinc": 1.64,
+        "copper": 379,
+        "manganese": 0.033
+      }
+    },
+    {
+      "id": "usda-15165",
+      "ndb": "15165",
+      "fdcId": 174217,
+      "name": "Мидии синие, приготовленные во влажной среде",
+      "aliases": "варёные морепродукты",
+      "description": "Mollusks, mussel, blue, cooked, moist heat",
+      "amounts": {
+        "vitamin-a": 91,
+        "vitamin-b1": 0.3,
+        "vitamin-b2": 0.42,
+        "vitamin-b3": 3,
+        "vitamin-b5": 0.95,
+        "vitamin-b6": 0.1,
+        "vitamin-b9": 76,
+        "vitamin-b12": 24,
+        "vitamin-c": 13.6,
+        "calcium": 33,
+        "magnesium": 37,
+        "potassium": 268,
+        "sodium": 369,
+        "phosphorus": 285,
+        "iron": 6.72,
+        "zinc": 2.67,
+        "copper": 149,
+        "manganese": 6.8,
+        "selenium": 89.6
+      }
+    },
+    {
+      "id": "usda-20009",
+      "ndb": "20009",
+      "fdcId": 170685,
+      "name": "Гречневая крупа обжаренная, сухая",
+      "aliases": "гречка гречки",
+      "description": "Buckwheat groats, roasted, dry",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0.224,
+        "vitamin-b2": 0.271,
+        "vitamin-b3": 5.14,
+        "vitamin-b5": 1.23,
+        "vitamin-b6": 0.353,
+        "vitamin-b9": 42,
+        "vitamin-b12": 0,
+        "vitamin-c": 0,
+        "vitamin-d": 0,
+        "calcium": 17,
+        "magnesium": 221,
+        "potassium": 320,
+        "sodium": 11,
+        "phosphorus": 319,
+        "iron": 2.47,
+        "zinc": 2.42,
+        "copper": 624,
+        "manganese": 1.62,
+        "selenium": 8.4
+      }
+    },
+    {
+      "id": "usda-20010",
+      "ndb": "20010",
+      "fdcId": 170686,
+      "name": "Гречневая крупа обжаренная, варёная",
+      "aliases": "гречка гречки каша",
+      "description": "Buckwheat groats, roasted, cooked",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0.04,
+        "vitamin-b2": 0.039,
+        "vitamin-b3": 0.94,
+        "vitamin-b5": 0.359,
+        "vitamin-b6": 0.077,
+        "vitamin-b9": 14,
+        "vitamin-b12": 0,
+        "vitamin-c": 0,
+        "vitamin-d": 0,
+        "vitamin-e": 0.09,
+        "vitamin-k": 1.9,
+        "calcium": 7,
+        "magnesium": 51,
+        "potassium": 88,
+        "sodium": 4,
+        "phosphorus": 70,
+        "iron": 0.8,
+        "zinc": 0.61,
+        "copper": 146,
+        "manganese": 0.403,
+        "selenium": 2.2
+      }
+    },
+    {
+      "id": "usda-8120",
+      "ndb": "8120",
+      "fdcId": 173904,
+      "name": "Овсяные хлопья, сухие, необогащённые",
+      "aliases": "овсянка геркулес",
+      "description": "Cereals, oats, regular and quick, not fortified, dry",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0.46,
+        "vitamin-b2": 0.155,
+        "vitamin-b3": 1.12,
+        "vitamin-b5": 1.12,
+        "vitamin-b6": 0.1,
+        "vitamin-b9": 32,
+        "vitamin-b12": 0,
+        "vitamin-c": 0,
+        "vitamin-d": 0,
+        "vitamin-e": 0.42,
+        "vitamin-k": 2,
+        "calcium": 52,
+        "magnesium": 138,
+        "potassium": 362,
+        "sodium": 6,
+        "phosphorus": 410,
+        "iron": 4.25,
+        "zinc": 3.64,
+        "copper": 391,
+        "manganese": 3.63,
+        "selenium": 28.9
+      }
+    },
+    {
+      "id": "usda-8121",
+      "ndb": "8121",
+      "fdcId": 173905,
+      "name": "Овсяная каша на воде, без соли, необогащённая",
+      "aliases": "овсянка геркулес",
+      "description": "Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0.076,
+        "vitamin-b2": 0.016,
+        "vitamin-b3": 0.225,
+        "vitamin-b5": 0.311,
+        "vitamin-b6": 0.005,
+        "vitamin-b9": 6,
+        "vitamin-b12": 0,
+        "vitamin-c": 0,
+        "vitamin-d": 0,
+        "vitamin-e": 0.08,
+        "vitamin-k": 0.3,
+        "calcium": 9,
+        "magnesium": 27,
+        "potassium": 70,
+        "sodium": 4,
+        "phosphorus": 77,
+        "iron": 0.9,
+        "zinc": 1,
+        "copper": 74,
+        "manganese": 0.58,
+        "selenium": 5.4,
+        "fluoride": 0.0716
+      }
+    },
+    {
+      "id": "usda-20444",
+      "ndb": "20444",
+      "fdcId": 169756,
+      "name": "Рис белый длиннозёрный, сухой, необогащённый",
+      "aliases": "риса",
+      "description": "Rice, white, long-grain, regular, raw, unenriched",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0.07,
+        "vitamin-b2": 0.049,
+        "vitamin-b3": 1.6,
+        "vitamin-b5": 1.01,
+        "vitamin-b6": 0.164,
+        "vitamin-b9": 8,
+        "vitamin-b12": 0,
+        "vitamin-c": 0,
+        "vitamin-d": 0,
+        "vitamin-e": 0.11,
+        "vitamin-k": 0.1,
+        "calcium": 28,
+        "magnesium": 25,
+        "potassium": 115,
+        "sodium": 5,
+        "phosphorus": 115,
+        "iron": 0.8,
+        "zinc": 1.09,
+        "copper": 220,
+        "manganese": 1.09,
+        "selenium": 15.1
+      }
+    },
+    {
+      "id": "usda-20445",
+      "ndb": "20445",
+      "fdcId": 169757,
+      "name": "Рис белый длиннозёрный, варёный без соли, необогащённый",
+      "aliases": "риса",
+      "description": "Rice, white, long-grain, regular, unenriched, cooked without salt",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0.02,
+        "vitamin-b2": 0.013,
+        "vitamin-b3": 0.4,
+        "vitamin-b5": 0.39,
+        "vitamin-b6": 0.093,
+        "vitamin-b9": 3,
+        "vitamin-b12": 0,
+        "vitamin-c": 0,
+        "vitamin-d": 0,
+        "vitamin-e": 0.04,
+        "vitamin-k": 0,
+        "calcium": 10,
+        "magnesium": 12,
+        "potassium": 35,
+        "sodium": 1,
+        "phosphorus": 43,
+        "iron": 0.2,
+        "zinc": 0.49,
+        "copper": 69,
+        "manganese": 0.472,
+        "selenium": 7.5
+      }
+    },
+    {
+      "id": "usda-20036",
+      "ndb": "20036",
+      "fdcId": 169703,
+      "name": "Рис бурый длиннозёрный, сухой",
+      "aliases": "коричневый риса",
+      "description": "Rice, brown, long-grain, raw (Includes foods for USDA's Food Distribution Program)",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0.541,
+        "vitamin-b2": 0.095,
+        "vitamin-b3": 6.49,
+        "vitamin-b5": 1.06,
+        "vitamin-b6": 0.477,
+        "vitamin-b9": 23,
+        "vitamin-b12": 0,
+        "vitamin-c": 0,
+        "vitamin-d": 0,
+        "vitamin-e": 0.6,
+        "vitamin-k": 0.6,
+        "calcium": 9,
+        "magnesium": 116,
+        "potassium": 250,
+        "sodium": 5,
+        "phosphorus": 311,
+        "iron": 1.29,
+        "zinc": 2.13,
+        "copper": 302,
+        "manganese": 2.85,
+        "selenium": 17.1
+      }
+    },
+    {
+      "id": "usda-20037",
+      "ndb": "20037",
+      "fdcId": 169704,
+      "name": "Рис бурый длиннозёрный, варёный",
+      "aliases": "коричневый риса",
+      "description": "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0.178,
+        "vitamin-b2": 0.069,
+        "vitamin-b3": 2.56,
+        "vitamin-b5": 0.38,
+        "vitamin-b6": 0.123,
+        "vitamin-b9": 9,
+        "vitamin-b12": 0,
+        "vitamin-c": 0,
+        "vitamin-d": 0,
+        "vitamin-e": 0.17,
+        "vitamin-k": 0.2,
+        "calcium": 3,
+        "magnesium": 39,
+        "potassium": 86,
+        "sodium": 4,
+        "phosphorus": 103,
+        "iron": 0.56,
+        "zinc": 0.71,
+        "copper": 106,
+        "manganese": 0.974,
+        "selenium": 5.8
+      }
+    },
+    {
+      "id": "usda-20420",
+      "ndb": "20420",
+      "fdcId": 168927,
+      "name": "Макароны, сухие, необогащённые",
+      "aliases": "паста",
+      "description": "Pasta, dry, unenriched",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0.09,
+        "vitamin-b2": 0.06,
+        "vitamin-b3": 1.7,
+        "vitamin-b5": 0.431,
+        "vitamin-b6": 0.142,
+        "vitamin-b9": 18,
+        "vitamin-b12": 0,
+        "vitamin-c": 0,
+        "vitamin-d": 0,
+        "vitamin-e": 0.11,
+        "vitamin-k": 0.1,
+        "calcium": 21,
+        "magnesium": 53,
+        "potassium": 223,
+        "sodium": 6,
+        "phosphorus": 189,
+        "iron": 1.3,
+        "zinc": 1.41,
+        "copper": 289,
+        "manganese": 0.917,
+        "selenium": 63.2
+      }
+    },
+    {
+      "id": "usda-20421",
+      "ndb": "20421",
+      "fdcId": 168928,
+      "name": "Макароны, варёные без соли, необогащённые",
+      "aliases": "паста",
+      "description": "Pasta, cooked, unenriched, without added salt",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0.02,
+        "vitamin-b2": 0.02,
+        "vitamin-b3": 0.4,
+        "vitamin-b5": 0.112,
+        "vitamin-b6": 0.049,
+        "vitamin-b9": 7,
+        "vitamin-b12": 0,
+        "vitamin-c": 0,
+        "vitamin-d": 0,
+        "vitamin-e": 0.06,
+        "vitamin-k": 0,
+        "calcium": 7,
+        "magnesium": 18,
+        "potassium": 44,
+        "sodium": 1,
+        "phosphorus": 58,
+        "iron": 0.5,
+        "zinc": 0.51,
+        "copper": 100,
+        "manganese": 0.322,
+        "selenium": 26.4
+      }
+    },
+    {
+      "id": "usda-20125",
+      "ndb": "20125",
+      "fdcId": 168910,
+      "name": "Макароны цельнозерновые, варёные",
+      "aliases": "паста",
+      "description": "Pasta, whole-wheat, cooked (Includes foods for USDA's Food Distribution Program)",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0.156,
+        "vitamin-b2": 0.099,
+        "vitamin-b3": 3.13,
+        "vitamin-b5": 0.268,
+        "vitamin-b6": 0.093,
+        "vitamin-b9": 21,
+        "vitamin-b12": 0,
+        "vitamin-c": 0,
+        "vitamin-d": 0,
+        "vitamin-e": 0.23,
+        "vitamin-k": 0.6,
+        "calcium": 13,
+        "magnesium": 54,
+        "potassium": 96,
+        "sodium": 4,
+        "phosphorus": 127,
+        "iron": 1.72,
+        "zinc": 1.34,
+        "copper": 225,
+        "manganese": 1.32,
+        "selenium": 36.3
+      }
+    },
+    {
+      "id": "usda-18060",
+      "ndb": "18060",
+      "fdcId": 172684,
+      "name": "Хлеб ржаной",
+      "aliases": "хлеба",
+      "description": "Bread, rye",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0.434,
+        "vitamin-b2": 0.335,
+        "vitamin-b3": 3.8,
+        "vitamin-b5": 0.44,
+        "vitamin-b6": 0.075,
+        "vitamin-b9": 151,
+        "vitamin-b12": 0,
+        "vitamin-c": 0.4,
+        "vitamin-d": 0,
+        "vitamin-e": 0.33,
+        "vitamin-k": 1.2,
+        "calcium": 73,
+        "magnesium": 40,
+        "potassium": 166,
+        "sodium": 603,
+        "phosphorus": 125,
+        "iron": 2.83,
+        "zinc": 1.14,
+        "copper": 186,
+        "manganese": 0.824,
+        "selenium": 30.9,
+        "fluoride": 0.051
+      }
+    },
+    {
+      "id": "usda-16070",
+      "ndb": "16070",
+      "fdcId": 172421,
+      "name": "Чечевица, варёная без соли",
+      "aliases": "чечевицы",
+      "description": "Lentils, mature seeds, cooked, boiled, without salt",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0.169,
+        "vitamin-b2": 0.073,
+        "vitamin-b3": 1.06,
+        "vitamin-b5": 0.638,
+        "vitamin-b6": 0.178,
+        "vitamin-b9": 181,
+        "vitamin-b12": 0,
+        "vitamin-c": 1.5,
+        "vitamin-d": 0,
+        "vitamin-e": 0.11,
+        "vitamin-k": 1.7,
+        "calcium": 19,
+        "magnesium": 36,
+        "potassium": 369,
+        "sodium": 2,
+        "phosphorus": 180,
+        "iron": 3.33,
+        "zinc": 1.27,
+        "copper": 251,
+        "manganese": 0.494,
+        "selenium": 2.8
+      }
+    },
+    {
+      "id": "usda-16057",
+      "ndb": "16057",
+      "fdcId": 173757,
+      "name": "Нут, варёный без соли",
+      "aliases": "турецкий горох",
+      "description": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",
+      "amounts": {
+        "vitamin-a": 1,
+        "vitamin-b1": 0.116,
+        "vitamin-b2": 0.063,
+        "vitamin-b3": 0.526,
+        "vitamin-b5": 0.286,
+        "vitamin-b6": 0.139,
+        "vitamin-b9": 172,
+        "vitamin-b12": 0,
+        "vitamin-c": 1.3,
+        "vitamin-d": 0,
+        "vitamin-e": 0.35,
+        "vitamin-k": 4,
+        "calcium": 49,
+        "magnesium": 48,
+        "potassium": 291,
+        "sodium": 7,
+        "phosphorus": 168,
+        "iron": 2.89,
+        "zinc": 1.53,
+        "copper": 352,
+        "manganese": 1.03,
+        "selenium": 3.7
+      }
+    },
+    {
+      "id": "usda-16033",
+      "ndb": "16033",
+      "fdcId": 175194,
+      "name": "Фасоль красная, варёная без соли",
+      "aliases": "фасоли",
+      "description": "Beans, kidney, red, mature seeds, cooked, boiled, without salt",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0.16,
+        "vitamin-b2": 0.058,
+        "vitamin-b3": 0.578,
+        "vitamin-b5": 0.22,
+        "vitamin-b6": 0.12,
+        "vitamin-b9": 130,
+        "vitamin-b12": 0,
+        "vitamin-c": 1.2,
+        "vitamin-d": 0,
+        "vitamin-e": 0.03,
+        "vitamin-k": 8.4,
+        "calcium": 28,
+        "magnesium": 45,
+        "potassium": 403,
+        "sodium": 2,
+        "phosphorus": 142,
+        "iron": 2.94,
+        "zinc": 1.07,
+        "copper": 242,
+        "manganese": 0.477,
+        "selenium": 1.2
+      }
+    },
+    {
+      "id": "usda-16050",
+      "ndb": "16050",
+      "fdcId": 175203,
+      "name": "Фасоль белая, варёная без соли",
+      "aliases": "фасоли",
+      "description": "Beans, white, mature seeds, cooked, boiled, without salt",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0.118,
+        "vitamin-b2": 0.046,
+        "vitamin-b3": 0.14,
+        "vitamin-b5": 0.229,
+        "vitamin-b6": 0.093,
+        "vitamin-b9": 81,
+        "vitamin-b12": 0,
+        "vitamin-c": 0,
+        "vitamin-d": 0,
+        "vitamin-e": 0.94,
+        "vitamin-k": 3.5,
+        "calcium": 90,
+        "magnesium": 63,
+        "potassium": 561,
+        "sodium": 6,
+        "phosphorus": 113,
+        "iron": 3.7,
+        "zinc": 1.38,
+        "copper": 287,
+        "manganese": 0.636,
+        "selenium": 1.3
+      }
+    },
+    {
+      "id": "usda-16015",
+      "ndb": "16015",
+      "fdcId": 173735,
+      "name": "Фасоль чёрная, варёная без соли",
+      "aliases": "фасоли",
+      "description": "Beans, black, mature seeds, cooked, boiled, without salt",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0.244,
+        "vitamin-b2": 0.059,
+        "vitamin-b3": 0.505,
+        "vitamin-b5": 0.242,
+        "vitamin-b6": 0.069,
+        "vitamin-b9": 149,
+        "vitamin-b12": 0,
+        "vitamin-c": 0,
+        "vitamin-d": 0,
+        "vitamin-e": 0.87,
+        "vitamin-k": 3.3,
+        "calcium": 27,
+        "magnesium": 70,
+        "potassium": 355,
+        "sodium": 1,
+        "phosphorus": 140,
+        "iron": 2.1,
+        "zinc": 1.12,
+        "copper": 209,
+        "manganese": 0.444,
+        "selenium": 1.2
+      }
+    },
+    {
+      "id": "usda-16086",
+      "ndb": "16086",
+      "fdcId": 172429,
+      "name": "Горох колотый, варёный без соли",
+      "aliases": "гороха",
+      "description": "Peas, split, mature seeds, cooked, boiled, without salt",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0.19,
+        "vitamin-b2": 0.056,
+        "vitamin-b3": 0.89,
+        "vitamin-b5": 0.595,
+        "vitamin-b6": 0.048,
+        "vitamin-b9": 65,
+        "vitamin-b12": 0,
+        "vitamin-c": 0.4,
+        "vitamin-d": 0,
+        "vitamin-e": 0.03,
+        "vitamin-k": 5,
+        "calcium": 14,
+        "magnesium": 36,
+        "potassium": 362,
+        "sodium": 2,
+        "phosphorus": 99,
+        "iron": 1.29,
+        "zinc": 1,
+        "copper": 181,
+        "manganese": 0.396,
+        "selenium": 0.6
+      }
+    },
+    {
+      "id": "usda-16087",
+      "ndb": "16087",
+      "fdcId": 172430,
+      "name": "Арахис, сырой",
+      "aliases": "арахиса",
+      "description": "Peanuts, all types, raw",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0.64,
+        "vitamin-b2": 0.135,
+        "vitamin-b3": 12.1,
+        "vitamin-b5": 1.77,
+        "vitamin-b6": 0.348,
+        "vitamin-b9": 240,
+        "vitamin-b12": 0,
+        "vitamin-c": 0,
+        "vitamin-d": 0,
+        "vitamin-e": 8.33,
+        "vitamin-k": 0,
+        "calcium": 92,
+        "magnesium": 168,
+        "potassium": 705,
+        "sodium": 18,
+        "phosphorus": 376,
+        "iron": 4.58,
+        "zinc": 3.27,
+        "copper": 1140,
+        "manganese": 1.93,
+        "selenium": 7.2
+      }
+    },
+    {
+      "id": "usda-12061",
+      "ndb": "12061",
+      "fdcId": 170567,
+      "name": "Миндаль",
+      "aliases": "миндаля орехи",
+      "description": "Nuts, almonds",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0.205,
+        "vitamin-b2": 1.14,
+        "vitamin-b3": 3.62,
+        "vitamin-b5": 0.471,
+        "vitamin-b6": 0.137,
+        "vitamin-b9": 44,
+        "vitamin-b12": 0,
+        "vitamin-c": 0,
+        "vitamin-d": 0,
+        "vitamin-e": 25.6,
+        "vitamin-k": 0,
+        "calcium": 269,
+        "magnesium": 270,
+        "potassium": 733,
+        "sodium": 1,
+        "phosphorus": 481,
+        "iron": 3.71,
+        "zinc": 3.12,
+        "copper": 1030,
+        "manganese": 2.18,
+        "selenium": 4.1
+      }
+    },
+    {
+      "id": "usda-12087",
+      "ndb": "12087",
+      "fdcId": 170162,
+      "name": "Кешью, сырые",
+      "aliases": "орехи",
+      "description": "Nuts, cashew nuts, raw",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0.423,
+        "vitamin-b2": 0.058,
+        "vitamin-b3": 1.06,
+        "vitamin-b5": 0.864,
+        "vitamin-b6": 0.417,
+        "vitamin-b9": 25,
+        "vitamin-b12": 0,
+        "vitamin-c": 0.5,
+        "vitamin-d": 0,
+        "vitamin-e": 0.9,
+        "vitamin-k": 34.1,
+        "calcium": 37,
+        "magnesium": 292,
+        "potassium": 660,
+        "sodium": 12,
+        "phosphorus": 593,
+        "iron": 6.68,
+        "zinc": 5.78,
+        "copper": 2200,
+        "manganese": 1.66,
+        "selenium": 19.9
+      }
+    },
+    {
+      "id": "usda-12151",
+      "ndb": "12151",
+      "fdcId": 170184,
+      "name": "Фисташки, сырые",
+      "aliases": "орехи",
+      "description": "Nuts, pistachio nuts, raw",
+      "amounts": {
+        "vitamin-a": 26,
+        "vitamin-b1": 0.87,
+        "vitamin-b2": 0.16,
+        "vitamin-b3": 1.3,
+        "vitamin-b5": 0.52,
+        "vitamin-b6": 1.7,
+        "vitamin-b9": 51,
+        "vitamin-b12": 0,
+        "vitamin-c": 5.6,
+        "vitamin-d": 0,
+        "vitamin-e": 2.86,
+        "calcium": 105,
+        "magnesium": 121,
+        "potassium": 1020,
+        "sodium": 1,
+        "phosphorus": 490,
+        "iron": 3.92,
+        "zinc": 2.2,
+        "copper": 1300,
+        "manganese": 1.2,
+        "selenium": 7,
+        "fluoride": 0.0034
+      }
+    },
+    {
+      "id": "usda-12155",
+      "ndb": "12155",
+      "fdcId": 170187,
+      "name": "Грецкие орехи",
+      "aliases": "грецкий орех",
+      "description": "Nuts, walnuts, english",
+      "amounts": {
+        "vitamin-a": 1,
+        "vitamin-b1": 0.341,
+        "vitamin-b2": 0.15,
+        "vitamin-b3": 1.12,
+        "vitamin-b5": 0.57,
+        "vitamin-b6": 0.537,
+        "vitamin-b9": 98,
+        "vitamin-b12": 0,
+        "vitamin-c": 1.3,
+        "vitamin-d": 0,
+        "vitamin-e": 0.7,
+        "vitamin-k": 2.7,
+        "calcium": 98,
+        "magnesium": 158,
+        "potassium": 441,
+        "sodium": 2,
+        "phosphorus": 346,
+        "iron": 2.91,
+        "zinc": 3.09,
+        "copper": 1590,
+        "manganese": 3.41,
+        "selenium": 4.9
+      }
+    },
+    {
+      "id": "usda-12014",
+      "ndb": "12014",
+      "fdcId": 170556,
+      "name": "Семечки тыквенные, очищенные, сушёные",
+      "aliases": "семена тыквы",
+      "description": "Seeds, pumpkin and squash seed kernels, dried",
+      "amounts": {
+        "vitamin-a": 1,
+        "vitamin-b1": 0.273,
+        "vitamin-b2": 0.153,
+        "vitamin-b3": 4.99,
+        "vitamin-b5": 0.75,
+        "vitamin-b6": 0.143,
+        "vitamin-b9": 58,
+        "vitamin-b12": 0,
+        "vitamin-c": 1.9,
+        "vitamin-d": 0,
+        "vitamin-e": 2.18,
+        "vitamin-k": 7.3,
+        "calcium": 46,
+        "magnesium": 592,
+        "potassium": 809,
+        "sodium": 7,
+        "phosphorus": 1230,
+        "iron": 8.82,
+        "zinc": 7.81,
+        "copper": 1340,
+        "manganese": 4.54,
+        "selenium": 9.4
+      }
+    },
+    {
+      "id": "usda-12039",
+      "ndb": "12039",
+      "fdcId": 170154,
+      "name": "Семечки подсолнечника, очищенные, обжаренные без соли",
+      "aliases": "семена подсолнуха",
+      "description": "Seeds, sunflower seed kernels, toasted, without salt",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0.325,
+        "vitamin-b2": 0.285,
+        "vitamin-b3": 4.2,
+        "vitamin-b5": 7.06,
+        "vitamin-b6": 0.805,
+        "vitamin-b9": 238,
+        "vitamin-b12": 0,
+        "vitamin-c": 1.4,
+        "vitamin-d": 0,
+        "calcium": 57,
+        "magnesium": 129,
+        "potassium": 491,
+        "sodium": 3,
+        "phosphorus": 1160,
+        "iron": 6.81,
+        "zinc": 5.3,
+        "copper": 1830,
+        "manganese": 2.11
+      }
+    },
+    {
+      "id": "usda-12220",
+      "ndb": "12220",
+      "fdcId": 169414,
+      "name": "Семена льна",
+      "aliases": "льняное семя",
+      "description": "Seeds, flaxseed",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 1.64,
+        "vitamin-b2": 0.161,
+        "vitamin-b3": 3.08,
+        "vitamin-b5": 0.985,
+        "vitamin-b6": 0.473,
+        "vitamin-b9": 87,
+        "vitamin-b12": 0,
+        "vitamin-c": 0.6,
+        "vitamin-d": 0,
+        "vitamin-e": 0.31,
+        "vitamin-k": 4.3,
+        "calcium": 255,
+        "magnesium": 392,
+        "potassium": 813,
+        "sodium": 30,
+        "phosphorus": 642,
+        "iron": 5.73,
+        "zinc": 4.34,
+        "copper": 1220,
+        "manganese": 2.48,
+        "selenium": 25.4
+      }
+    },
+    {
+      "id": "usda-12006",
+      "ndb": "12006",
+      "fdcId": 170554,
+      "name": "Семена чиа, сушёные",
+      "aliases": "",
+      "description": "Seeds, chia seeds, dried",
+      "amounts": {
+        "vitamin-b1": 0.62,
+        "vitamin-b2": 0.17,
+        "vitamin-b3": 8.83,
+        "vitamin-b12": 0,
+        "vitamin-c": 1.6,
+        "vitamin-e": 0.5,
+        "calcium": 631,
+        "magnesium": 335,
+        "potassium": 407,
+        "sodium": 16,
+        "phosphorus": 860,
+        "iron": 7.72,
+        "zinc": 4.58,
+        "copper": 924,
+        "manganese": 2.72,
+        "selenium": 55.2
+      }
+    },
+    {
+      "id": "usda-12023",
+      "ndb": "12023",
+      "fdcId": 170150,
+      "name": "Кунжут цельный неочищенный, сушёный",
+      "aliases": "семена",
+      "description": "Seeds, sesame seeds, whole, dried",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0.791,
+        "vitamin-b2": 0.247,
+        "vitamin-b3": 4.52,
+        "vitamin-b5": 0.05,
+        "vitamin-b6": 0.79,
+        "vitamin-b9": 97,
+        "vitamin-b12": 0,
+        "vitamin-c": 0,
+        "vitamin-d": 0,
+        "vitamin-e": 0.25,
+        "vitamin-k": 0,
+        "calcium": 975,
+        "magnesium": 351,
+        "potassium": 468,
+        "sodium": 11,
+        "phosphorus": 629,
+        "iron": 14.6,
+        "zinc": 7.75,
+        "copper": 4080,
+        "manganese": 2.46,
+        "selenium": 34.4
+      }
+    },
+    {
+      "id": "usda-12201",
+      "ndb": "12201",
+      "fdcId": 169412,
+      "name": "Кунжут очищенный, сушёный",
+      "aliases": "семена",
+      "description": "Seeds, sesame seed kernels, dried (decorticated)",
+      "amounts": {
+        "vitamin-a": 3,
+        "vitamin-b1": 0.699,
+        "vitamin-b2": 0.09,
+        "vitamin-b3": 5.8,
+        "vitamin-b5": 0.29,
+        "vitamin-b6": 0.4,
+        "vitamin-b9": 115,
+        "vitamin-b12": 0,
+        "vitamin-c": 0,
+        "vitamin-d": 0,
+        "vitamin-e": 1.68,
+        "vitamin-k": 0,
+        "calcium": 60,
+        "magnesium": 345,
+        "potassium": 370,
+        "sodium": 47,
+        "phosphorus": 667,
+        "iron": 6.36,
+        "zinc": 6.73,
+        "copper": 1400,
+        "manganese": 1.44,
+        "selenium": 34.4
+      }
+    },
+    {
+      "id": "usda-4053",
+      "ndb": "4053",
+      "fdcId": 171413,
+      "name": "Масло оливковое",
+      "aliases": "масла",
+      "description": "Oil, olive, salad or cooking",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0,
+        "vitamin-b2": 0,
+        "vitamin-b3": 0,
+        "vitamin-b5": 0,
+        "vitamin-b6": 0,
+        "vitamin-b9": 0,
+        "vitamin-b12": 0,
+        "vitamin-c": 0,
+        "vitamin-d": 0,
+        "vitamin-e": 14.4,
+        "vitamin-k": 60.2,
+        "calcium": 1,
+        "magnesium": 0,
+        "potassium": 1,
+        "sodium": 2,
+        "phosphorus": 0,
+        "iron": 0.56,
+        "zinc": 0,
+        "copper": 0,
+        "manganese": 0,
+        "selenium": 0
+      }
+    },
+    {
+      "id": "usda-4506",
+      "ndb": "4506",
+      "fdcId": 171025,
+      "name": "Масло подсолнечное, около 65% линолевой кислоты",
+      "aliases": "масла",
+      "description": "Oil, sunflower, linoleic, (approx. 65%)",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0,
+        "vitamin-b2": 0,
+        "vitamin-b3": 0,
+        "vitamin-b5": 0,
+        "vitamin-b6": 0,
+        "vitamin-b9": 0,
+        "vitamin-b12": 0,
+        "vitamin-c": 0,
+        "vitamin-d": 0,
+        "vitamin-e": 41.1,
+        "vitamin-k": 5.4,
+        "calcium": 0,
+        "magnesium": 0,
+        "potassium": 0,
+        "sodium": 0,
+        "phosphorus": 0,
+        "iron": 0,
+        "zinc": 0,
+        "copper": 0,
+        "selenium": 0
+      }
+    },
+    {
+      "id": "usda-19165",
+      "ndb": "19165",
+      "fdcId": 169593,
+      "name": "Какао-порошок без сахара",
+      "aliases": "какао",
+      "description": "Cocoa, dry powder, unsweetened",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0.078,
+        "vitamin-b2": 0.241,
+        "vitamin-b3": 2.18,
+        "vitamin-b5": 0.254,
+        "vitamin-b6": 0.118,
+        "vitamin-b9": 32,
+        "vitamin-b12": 0,
+        "vitamin-c": 0,
+        "vitamin-d": 0,
+        "vitamin-e": 0.1,
+        "vitamin-k": 2.5,
+        "calcium": 128,
+        "magnesium": 499,
+        "potassium": 1520,
+        "sodium": 21,
+        "phosphorus": 734,
+        "iron": 13.9,
+        "zinc": 6.81,
+        "copper": 3790,
+        "manganese": 3.84,
+        "selenium": 14.3
+      }
+    },
+    {
+      "id": "usda-19296",
+      "ndb": "19296",
+      "fdcId": 169640,
+      "name": "Мёд",
+      "aliases": "меда мёда",
+      "description": "Honey",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0,
+        "vitamin-b2": 0.038,
+        "vitamin-b3": 0.121,
+        "vitamin-b5": 0.068,
+        "vitamin-b6": 0.024,
+        "vitamin-b9": 2,
+        "vitamin-b12": 0,
+        "vitamin-c": 0.5,
+        "vitamin-d": 0,
+        "vitamin-e": 0,
+        "vitamin-k": 0,
+        "calcium": 6,
+        "magnesium": 2,
+        "potassium": 52,
+        "sodium": 4,
+        "phosphorus": 4,
+        "iron": 0.42,
+        "zinc": 0.22,
+        "copper": 36,
+        "manganese": 0.08,
+        "selenium": 0.8,
+        "fluoride": 0.007
+      }
+    },
+    {
+      "id": "usda-19335",
+      "ndb": "19335",
+      "fdcId": 169655,
+      "name": "Сахар-песок",
+      "aliases": "сахара",
+      "description": "Sugars, granulated",
+      "amounts": {
+        "vitamin-a": 0,
+        "vitamin-b1": 0,
+        "vitamin-b2": 0.019,
+        "vitamin-b3": 0,
+        "vitamin-b5": 0,
+        "vitamin-b6": 0,
+        "vitamin-b9": 0,
+        "vitamin-b12": 0,
+        "vitamin-c": 0,
+        "vitamin-d": 0,
+        "vitamin-e": 0,
+        "vitamin-k": 0,
+        "calcium": 1,
+        "magnesium": 0,
+        "potassium": 2,
+        "sodium": 1,
+        "phosphorus": 0,
+        "iron": 0.05,
+        "zinc": 0.01,
+        "copper": 7,
+        "manganese": 0.004,
+        "selenium": 0.6,
+        "fluoride": 0
+      }
+    }
+  ]
+}
